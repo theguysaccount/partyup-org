@@ -160,23 +160,23 @@ export default async function CommitteeDetailPage({
                 </span>
               </div>
 
-              <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 divide-x divide-slate-200 border-b border-slate-200">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 sm:divide-x divide-slate-200 border-b border-slate-200">
                 <div className="p-5">
                   <p className="eyebrow text-slate-500">Total Receipts</p>
-                  <p className="text-2xl font-black font-mono text-[#0b1220] mt-1">
+                  <p className="text-xl sm:text-2xl font-black font-mono text-[#0b1220] mt-1 break-words">
                     {formatExactUsd(record.financials.totalReceipts)}
                   </p>
                 </div>
                 <div className="p-5">
                   <p className="eyebrow text-slate-500">Total Disbursements</p>
-                  <p className="text-2xl font-black font-mono text-[#0b1220] mt-1">
+                  <p className="text-xl sm:text-2xl font-black font-mono text-[#0b1220] mt-1 break-words">
                     {formatExactUsd(record.financials.totalDisbursements)}
                   </p>
                 </div>
                 <div className="p-5">
                   <p className="eyebrow text-slate-500">Cash on Hand (Close)</p>
                   <p
-                    className={`text-2xl font-black font-mono mt-1 ${
+                    className={`text-xl sm:text-2xl font-black font-mono mt-1 break-words ${
                       record.financials.cashOnHand < 0 ? 'text-red-700' : 'text-emerald-800'
                     }`}
                   >
@@ -185,7 +185,7 @@ export default async function CommitteeDetailPage({
                 </div>
                 <div className="p-5">
                   <p className="eyebrow text-slate-500">Debts Owed By Committee</p>
-                  <p className="text-2xl font-black font-mono text-[#0b1220] mt-1">
+                  <p className="text-xl sm:text-2xl font-black font-mono text-[#0b1220] mt-1 break-words">
                     {formatExactUsd(record.financials.debtsOwed)}
                   </p>
                 </div>
