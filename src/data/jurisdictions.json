@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-17T00:04:57.528Z",
+    "generatedAt": "2026-12-17T17:14:12.303Z",
     "jurisdictionCount": 56,
     "sources": [
       {
@@ -891,8 +891,8 @@
         "committeeCount": 10,
         "qualifiedCount": 2,
         "nonMajorCount": 1,
-        "totalReceipts": 3721760.85,
-        "totalCashOnHand": 586463.4
+        "totalReceipts": 3722860.85,
+        "totalCashOnHand": 587563.4
       }
     },
     {
@@ -1553,7 +1553,7 @@
         "registrationLookup": "https://teamrv-mvp.sos.texas.gov/MVP/mvp.do"
       },
       "fec2026": {
-        "committeeCount": 39,
+        "committeeCount": 40,
         "qualifiedCount": 9,
         "nonMajorCount": 3,
         "totalReceipts": 42493152.12,
