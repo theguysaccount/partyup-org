@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  --navy: #0b1220;
+  --navy-elevated: #111b2e;
+  --navy-border: #1f2e4a;
+  --paper: #ffffff;
+  --alabaster: #f6f8fb;
+  --ink: #0b1220;
+  --ink-muted: #475569;
+  --line: #cbd5e1;
+  --line-strong: #0b1220;
+  --cobalt: #1d4ed8;
+  --cobalt-dark: #1e40af;
+  --crimson: #c81e1e;
+  --emerald: #047857;
+  --amber: #b45309;
+  --magenta: #be185d;
+  --purple: #6d28d9;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--paper);
+    color: var(--ink);
+  }
+
+  body {
+    font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  code,
+  kbd,
+  pre,
+  .font-mono {
+    font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.font-editorial {
+  font-family: var(--font-editorial), Georgia, "Times New Roman", serif;
+}
+
+.spectrum-bar {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  height: 5px;
+  width: 100%;
+}
+
+.spectrum-bar > span:nth-child(1) { background: #0b1220; }
+.spectrum-bar > span:nth-child(2) { background: #c81e1e; }
+.spectrum-bar > span:nth-child(3) { background: #1d4ed8; }
+.spectrum-bar > span:nth-child(4) { background: #047857; }
+.spectrum-bar > span:nth-child(5) { background: #b45309; }
+.spectrum-bar > span:nth-child(6) { background: #be185d; }
+.spectrum-bar > span:nth-child(7) { background: #6d28d9; }
+
+.eyebrow {
+  font-family: var(--font-geist-mono), ui-monospace, monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Subtle architectural seal background accent for hero */
+.hero-seal-bg {
+  background-image:
+    radial-gradient(circle at 86% 24%, rgba(200, 30, 30, 0.08) 0%, rgba(200, 30, 30, 0.08) 18%, transparent 18.5%),
+    radial-gradient(circle at 86% 24%, transparent 0%, transparent 28%, rgba(29, 78, 216, 0.07) 28.5%, rgba(29, 78, 216, 0.07) 40%, transparent 40.5%);
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}

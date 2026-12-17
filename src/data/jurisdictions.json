@@ -1,0 +1,1805 @@
+{
+  "metadata": {
+    "generatedAt": "2026-12-17T00:04:57.528Z",
+    "jurisdictionCount": 56,
+    "sources": [
+      {
+        "name": "FEC Combined Federal/State Disclosure and Election Directory (July 2025 revision)",
+        "url": "https://www.fec.gov/resources/cms-content/documents/cfsded.pdf",
+        "verifiedAt": "2026-12-12"
+      },
+      {
+        "name": "U.S. Election Assistance Commission (EAC) State Election Directory",
+        "url": "https://www.eac.gov/voters/register-and-vote-in-your-state",
+        "verifiedAt": "2026-12-14"
+      }
+    ],
+    "boundaryNote": "State party recognition, petition signature formulas, filing windows, and state committee reporting rules are governed by state statute and change after general elections. Verify active thresholds directly with the official jurisdiction authority before printing petitions or accepting state-account contributions."
+  },
+  "jurisdictions": [
+    {
+      "code": "AL",
+      "slug": "al",
+      "name": "Alabama",
+      "kind": "state",
+      "fecDirectoryPage": 21,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.sos.alabama.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18156",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.alabama.gov/index.php/city-county-lookup",
+        "voterRegistration": "https://www.sos.alabama.gov/alabama-votes/voter/register-to-vote",
+        "registrationLookup": "https://myinfo.alabamavotes.gov/voterview"
+      },
+      "fec2026": {
+        "committeeCount": 6,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 6061467.49,
+        "totalCashOnHand": 88914.26
+      }
+    },
+    {
+      "code": "AK",
+      "slug": "ak",
+      "name": "Alaska",
+      "kind": "state",
+      "fecDirectoryPage": 23,
+      "disclosureAgencies": [
+        {
+          "name": "ALASKA PUBLIC OFFICES COMMISSION",
+          "url": "https://apoc.doa.alaska.gov",
+          "responsibilities": [
+            "State and Municipal Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18161",
+      "electionLinks": {
+        "localOfficials": "https://www.elections.alaska.gov/contact-information/",
+        "voterRegistration": "https://voterregistration.alaska.gov/",
+        "registrationLookup": "https://myvoterportal.alaska.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 12925525.42,
+        "totalCashOnHand": 1281386.56
+      }
+    },
+    {
+      "code": "AS",
+      "slug": "as",
+      "name": "American Samoa",
+      "kind": "territory",
+      "fecDirectoryPage": 25,
+      "disclosureAgencies": [
+        {
+          "name": "ELECTION OFFICE",
+          "url": "https://aselectionoffice.gov",
+          "responsibilities": [
+            "Territorial Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18441",
+      "electionLinks": {
+        "localOfficials": null,
+        "voterRegistration": "https://www.aselectionoffice.gov/registration",
+        "registrationLookup": null
+      },
+      "fec2026": {
+        "committeeCount": 1,
+        "qualifiedCount": 0,
+        "nonMajorCount": 0,
+        "totalReceipts": 240535.45,
+        "totalCashOnHand": 29139.67
+      }
+    },
+    {
+      "code": "AZ",
+      "slug": "az",
+      "name": "Arizona",
+      "kind": "state",
+      "fecDirectoryPage": 26,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://azsos.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        },
+        {
+          "name": "CITIZENS CLEAN ELECTIONS COMMISSION",
+          "url": "https://www.azcleanelections.gov",
+          "responsibilities": [
+            "Regulation of Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18166",
+      "electionLinks": {
+        "localOfficials": "https://azsos.gov/county-election-info",
+        "voterRegistration": "https://azsos.gov/elections/voters/registering-vote",
+        "registrationLookup": "https://my.arizona.vote/WhereToVote.aspx?s=individual"
+      },
+      "fec2026": {
+        "committeeCount": 9,
+        "qualifiedCount": 3,
+        "nonMajorCount": 3,
+        "totalReceipts": 14805670.14,
+        "totalCashOnHand": 1225955.86
+      }
+    },
+    {
+      "code": "AR",
+      "slug": "ar",
+      "name": "Arkansas",
+      "kind": "state",
+      "fecDirectoryPage": 29,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.sos.arkansas.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18171",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.arkansas.gov/elections/elected-officials/",
+        "voterRegistration": "https://www.sos.arkansas.gov/elections/voter-information",
+        "registrationLookup": "https://www.voterview.ar-nova.org/voterview"
+      },
+      "fec2026": {
+        "committeeCount": 5,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 4852217.72,
+        "totalCashOnHand": 453013.77
+      }
+    },
+    {
+      "code": "CA",
+      "slug": "ca",
+      "name": "California",
+      "kind": "state",
+      "fecDirectoryPage": 31,
+      "disclosureAgencies": [
+        {
+          "name": "CALIFORNIA FAIR POLITICAL PRACTICES COMMISSION",
+          "url": "https://www.fppc.ca.gov",
+          "responsibilities": [
+            "State and Local Campaign Finance Disclosure"
+          ]
+        },
+        {
+          "name": "FRANCHISE TAX BOARD",
+          "url": "https://www.ftb.ca.gov",
+          "responsibilities": [
+            "Random Audits of Campaign Finance Reports and"
+          ]
+        },
+        {
+          "name": "LOS ANGELES COUNTY REGISTRAR-RECORDER/COUNTY CLERK",
+          "url": "https://www.lavote.gov",
+          "responsibilities": [
+            "State Candidates under $25,000 Threshold"
+          ]
+        },
+        {
+          "name": "SACRAMENTO COUNTY VOTER REGISTRATION AND ELECTIONS",
+          "url": "https://elections.saccounty.net",
+          "responsibilities": [
+            "County Campaign Finance Reports"
+          ]
+        },
+        {
+          "name": "SAN FRANCISCO DEPARTMENT OF ELECTIONS",
+          "url": "https://www.sf.gov/departments-department-elections",
+          "responsibilities": [
+            "Statewide Campaign Finance Reports"
+          ]
+        },
+        {
+          "name": "SAN FRANCISCO ETHICS COMMISSION",
+          "url": "https://sfethics.org",
+          "responsibilities": [
+            "City and County Campaign Finance Reports",
+            "Campaign Finance and Ethics-Related Laws"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18176",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.ca.gov/elections/voting-resources/county-elections-offices",
+        "voterRegistration": "https://registertovote.ca.gov/",
+        "registrationLookup": "https://voterstatus.sos.ca.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 134,
+        "qualifiedCount": 58,
+        "nonMajorCount": 12,
+        "totalReceipts": 38758358.78,
+        "totalCashOnHand": 3695465.62
+      }
+    },
+    {
+      "code": "CO",
+      "slug": "co",
+      "name": "Colorado",
+      "kind": "state",
+      "fecDirectoryPage": 34,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://coloradosos.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "State Lobby Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18181",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.state.co.us/pubs/elections/Resources/CountyElectionOffices.html",
+        "voterRegistration": "https://www.coloradosos.gov/voter/pages/pub/olvr/verifyNewVoter.xhtml",
+        "registrationLookup": "https://www.sos.state.co.us/voter/pages/pub/olvr/findVoterReg.xhtml"
+      },
+      "fec2026": {
+        "committeeCount": 10,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 6450140.5,
+        "totalCashOnHand": 982352.98
+      }
+    },
+    {
+      "code": "CT",
+      "slug": "ct",
+      "name": "Connecticut",
+      "kind": "state",
+      "fecDirectoryPage": 36,
+      "disclosureAgencies": [
+        {
+          "name": "STATE ELECTIONS ENFORCEMENT COMMISSION",
+          "url": "https://portal.ct.gov/sec",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Enforcement of State Campaign Finance and"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18186",
+      "electionLinks": {
+        "localOfficials": "https://portal.ct.gov/SOTS/Election-Services/Find-Your-Town-Clerk-Registrar-and-Elected-Officials/Find-Your-Town-Clerk-Registrar-of-Voters-and-Elected-Officials",
+        "voterRegistration": "https://portal.ct.gov/SOTS/Election-Services/Voter-Information/Voter-Registration-Information",
+        "registrationLookup": "https://portaldir.ct.gov/sots/LookUp.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 7,
+        "qualifiedCount": 2,
+        "nonMajorCount": 2,
+        "totalReceipts": 3738732.44,
+        "totalCashOnHand": 710881.56
+      }
+    },
+    {
+      "code": "DE",
+      "slug": "de",
+      "name": "Delaware",
+      "kind": "state",
+      "fecDirectoryPage": 38,
+      "disclosureAgencies": [
+        {
+          "name": "STATE ELECTION COMMISSIONER",
+          "url": "https://elections.delaware.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18191",
+      "electionLinks": {
+        "localOfficials": "https://elections.delaware.gov/locations.shtml",
+        "voterRegistration": "https://ivote.de.gov/VoterView/registrant/newregistrant",
+        "registrationLookup": "https://ivote.de.gov/VoterView"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 2415395.43,
+        "totalCashOnHand": 267796.73
+      }
+    },
+    {
+      "code": "DC",
+      "slug": "dc",
+      "name": "District of Columbia",
+      "kind": "district",
+      "fecDirectoryPage": 40,
+      "disclosureAgencies": [
+        {
+          "name": "OFFICE OF CAMPAIGN FINANCE",
+          "url": "https://ocf.dc.gov",
+          "responsibilities": [
+            "District Campaign Finance Reports",
+            "District Initiative/Referendum Spending Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18196",
+      "electionLinks": {
+        "localOfficials": null,
+        "voterRegistration": "https://dcboe.org/voters/register-to-vote/register-update-voter-registration",
+        "registrationLookup": "https://apps.dcboe.org/vrs"
+      },
+      "fec2026": {
+        "committeeCount": 21,
+        "qualifiedCount": 11,
+        "nonMajorCount": 4,
+        "totalReceipts": 1741368033.39,
+        "totalCashOnHand": 139262022.29
+      }
+    },
+    {
+      "code": "FL",
+      "slug": "fl",
+      "name": "Florida",
+      "kind": "state",
+      "fecDirectoryPage": 42,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://dos.fl.gov/",
+          "responsibilities": [
+            "State Campaign Finance Reports for Candidates"
+          ]
+        },
+        {
+          "name": "FLORIDA ELECTIONS COMMISSION",
+          "url": "https://www.fec.state.fl.us",
+          "responsibilities": [
+            "Enforcement of Florida’s Campaign Finance and"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18201",
+      "electionLinks": {
+        "localOfficials": "https://dos.myflorida.com/elections/contacts/supervisor-of-elections/",
+        "voterRegistration": "https://registertovoteflorida.gov/home",
+        "registrationLookup": "https://registration.elections.myflorida.com/CheckVoterStatus"
+      },
+      "fec2026": {
+        "committeeCount": 22,
+        "qualifiedCount": 6,
+        "nonMajorCount": 7,
+        "totalReceipts": 37565345.82,
+        "totalCashOnHand": 2703558.97
+      }
+    },
+    {
+      "code": "GA",
+      "slug": "ga",
+      "name": "Georgia",
+      "kind": "state",
+      "fecDirectoryPage": 44,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.ga.gov/",
+          "responsibilities": [
+            "State Campaign Finance Reports Filed Prior to"
+          ]
+        },
+        {
+          "name": "GOVERNMENT TRANSPARENCY AND CAMPAIGN FINANCE COMMISSION",
+          "url": "https://efile.ethics.ga.gov",
+          "responsibilities": [
+            "(Online via FEC.gov)",
+            "State Campaign Finance Reports",
+            "State Campaign Finance Disclosure Enforcement"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18206",
+      "electionLinks": {
+        "localOfficials": "https://sos.ga.gov/county-elections-offices",
+        "voterRegistration": "https://sos.ga.gov/how-to-guide/how-guide-registering-vote",
+        "registrationLookup": "https://mvp.sos.ga.gov/s/"
+      },
+      "fec2026": {
+        "committeeCount": 15,
+        "qualifiedCount": 1,
+        "nonMajorCount": 6,
+        "totalReceipts": 25981995.6,
+        "totalCashOnHand": 789918.08
+      }
+    },
+    {
+      "code": "GU",
+      "slug": "gu",
+      "name": "Guam",
+      "kind": "territory",
+      "fecDirectoryPage": 46,
+      "disclosureAgencies": [
+        {
+          "name": "ELECTION COMMISSION",
+          "url": "https://gec.guam.gov",
+          "responsibilities": [
+            "Territorial Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18426",
+      "electionLinks": {
+        "localOfficials": null,
+        "voterRegistration": "https://gec.guam.gov/registering-to-vote/",
+        "registrationLookup": null
+      },
+      "fec2026": {
+        "committeeCount": 2,
+        "qualifiedCount": 0,
+        "nonMajorCount": 0,
+        "totalReceipts": 365459.74,
+        "totalCashOnHand": 48172.27
+      }
+    },
+    {
+      "code": "HI",
+      "slug": "hi",
+      "name": "Hawaii",
+      "kind": "state",
+      "fecDirectoryPage": 48,
+      "disclosureAgencies": [
+        {
+          "name": "CAMPAIGN SPENDING COMMISSION",
+          "url": "https://ags.hawaii.gov/campaign",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18211",
+      "electionLinks": {
+        "localOfficials": "https://elections.hawaii.gov/resources/county-election-divisions/",
+        "voterRegistration": "https://olvr.hawaii.gov/",
+        "registrationLookup": "https://olvr.hawaii.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 2099055.68,
+        "totalCashOnHand": 82572.91
+      }
+    },
+    {
+      "code": "ID",
+      "slug": "id",
+      "name": "Idaho",
+      "kind": "state",
+      "fecDirectoryPage": 50,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.idaho.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18216",
+      "electionLinks": {
+        "localOfficials": "https://voteidaho.gov/county-clerks/",
+        "voterRegistration": "https://elections.sos.idaho.gov/ElectionLink/ElectionLink/ApplicationInstructions.aspx",
+        "registrationLookup": "https://elections.sos.idaho.gov/ElectionLink/ElectionLink/VoterSearch.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 4694544.49,
+        "totalCashOnHand": 319003.78
+      }
+    },
+    {
+      "code": "IL",
+      "slug": "il",
+      "name": "Illinois",
+      "kind": "state",
+      "fecDirectoryPage": 51,
+      "disclosureAgencies": [
+        {
+          "name": "STATE BOARD OF ELECTIONS",
+          "url": "https://www.elections.il.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Federal Campaign Finance Reports (Online via FEC.gov)"
+          ]
+        },
+        {
+          "name": "COOK COUNTY BOARD OF ETHICS",
+          "url": "https://www.cookcountyil.gov/agency/board-ethics-1",
+          "responsibilities": [
+            "Audit Campaign Disclosures"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18221",
+      "electionLinks": {
+        "localOfficials": "https://www.elections.il.gov/ElectionOperations/ElectionAuthorities.aspx",
+        "voterRegistration": "https://ova.elections.il.gov/",
+        "registrationLookup": "https://ova.elections.il.gov/RegistrationLookup.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 10,
+        "qualifiedCount": 4,
+        "nonMajorCount": 2,
+        "totalReceipts": 16572166.49,
+        "totalCashOnHand": 6681045.83
+      }
+    },
+    {
+      "code": "IN",
+      "slug": "in",
+      "name": "Indiana",
+      "kind": "state",
+      "fecDirectoryPage": 54,
+      "disclosureAgencies": [
+        {
+          "name": "INDIANA ELECTION DIVISION",
+          "url": "https://www.in.gov/sos/elections",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Federal Campaign Finance Reports (Online via FEC.gov)"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18226",
+      "electionLinks": {
+        "localOfficials": "https://indianavoters.in.gov/CountyContact/Index",
+        "voterRegistration": "https://indianavoters.in.gov/",
+        "registrationLookup": "https://indianavoters.in.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 10,
+        "qualifiedCount": 4,
+        "nonMajorCount": 4,
+        "totalReceipts": 10976786.09,
+        "totalCashOnHand": 362631.08
+      }
+    },
+    {
+      "code": "IA",
+      "slug": "ia",
+      "name": "Iowa",
+      "kind": "state",
+      "fecDirectoryPage": 56,
+      "disclosureAgencies": [
+        {
+          "name": "ETHICS AND CAMPAIGN DISCLOSURE BOARD",
+          "url": "https://ethics.iowa.gov",
+          "responsibilities": [
+            "(Online via FEC.gov)",
+            "State Campaign Finance Reports",
+            "County and Local Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18231",
+      "electionLinks": {
+        "localOfficials": "https://sos.iowa.gov/elections/auditors/auditorslist.html",
+        "voterRegistration": "https://sos.iowa.gov/voters/voter-registration",
+        "registrationLookup": "https://sos.iowa.gov/elections/voterreg/regtovote/search.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 9,
+        "qualifiedCount": 4,
+        "nonMajorCount": 0,
+        "totalReceipts": 19635217.77,
+        "totalCashOnHand": 1651505.28
+      }
+    },
+    {
+      "code": "KS",
+      "slug": "ks",
+      "name": "Kansas",
+      "kind": "state",
+      "fecDirectoryPage": 59,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.kansas.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        },
+        {
+          "name": "GOVERNMENTAL ETHICS COMMISSION",
+          "url": "https://kpdc.kansas.gov",
+          "responsibilities": [
+            "Reviews Disclosure Reports for Compliance with Campaign, Ethics and Lobby Laws",
+            "Administers and Enforces the State’s Campaign Finance, Lobbying and Conflict of Interest Laws"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18236",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.ks.gov/elections/county_election_officers.aspx",
+        "voterRegistration": "https://www.kdor.ks.gov/apps/voterreg/home/index",
+        "registrationLookup": "https://myvoteinfo.voteks.org/voterview/"
+      },
+      "fec2026": {
+        "committeeCount": 5,
+        "qualifiedCount": 2,
+        "nonMajorCount": 2,
+        "totalReceipts": 5148933.99,
+        "totalCashOnHand": 368208.99
+      }
+    },
+    {
+      "code": "KY",
+      "slug": "ky",
+      "name": "Kentucky",
+      "kind": "state",
+      "fecDirectoryPage": 61,
+      "disclosureAgencies": [
+        {
+          "name": "REGISTRY OF ELECTION FINANCE",
+          "url": "https://kref.ky.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        },
+        {
+          "name": "ATTORNEY GENERAL",
+          "url": "https://www.ag.ky.gov",
+          "responsibilities": [
+            "Including Violations of Campaign Finance"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18241",
+      "electionLinks": {
+        "localOfficials": "https://elect.ky.gov/About-Us/Pages/County-Clerks.aspx",
+        "voterRegistration": "https://vrsws.sos.ky.gov/ovrweb/",
+        "registrationLookup": "https://vrsws.sos.ky.gov/VIC/"
+      },
+      "fec2026": {
+        "committeeCount": 7,
+        "qualifiedCount": 4,
+        "nonMajorCount": 0,
+        "totalReceipts": 8384739.99,
+        "totalCashOnHand": 1493812.03
+      }
+    },
+    {
+      "code": "LA",
+      "slug": "la",
+      "name": "Louisiana",
+      "kind": "state",
+      "fecDirectoryPage": 63,
+      "disclosureAgencies": [
+        {
+          "name": "BOARD OF ETHICS AND SUPERVISORY COMMITTEE ON CAMPAIGN FINANCE DISCLOSURE",
+          "url": "https://ethics.la.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports (Filed at State,",
+            "State Campaign Finance Reports (Filed at State, Parish and Local Levels)",
+            "Lobbyists Expenditure Disclosure Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18246",
+      "electionLinks": {
+        "localOfficials": "https://voterportal.sos.la.gov/registrar",
+        "voterRegistration": "https://www.sos.la.gov/elections-voting/register-to-vote",
+        "registrationLookup": "https://voterportal.sos.la.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 5,
+        "qualifiedCount": 2,
+        "nonMajorCount": 0,
+        "totalReceipts": 6773058.35,
+        "totalCashOnHand": 1160246.13
+      }
+    },
+    {
+      "code": "ME",
+      "slug": "me",
+      "name": "Maine",
+      "kind": "state",
+      "fecDirectoryPage": 66,
+      "disclosureAgencies": [
+        {
+          "name": "COMMISSION ON GOVERNMENTAL ETHICS AND ELECTION PRACTICES",
+          "url": "https://www.maine.gov/ethics",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18251",
+      "electionLinks": {
+        "localOfficials": "https://www1.maine.gov/sos/elections-voting/find-a-municipal-clerk-or-registrar",
+        "voterRegistration": "https://registertovote.sos.maine.gov/",
+        "registrationLookup": "https://www1.maine.gov/sos/elections-voting/find-a-municipal-clerk-or-registrar"
+      },
+      "fec2026": {
+        "committeeCount": 4,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 9129019.46,
+        "totalCashOnHand": 733321.68
+      }
+    },
+    {
+      "code": "MD",
+      "slug": "md",
+      "name": "Maryland",
+      "kind": "state",
+      "fecDirectoryPage": 68,
+      "disclosureAgencies": [
+        {
+          "name": "STATE BOARD OF ELECTIONS",
+          "url": "https://elections.maryland.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports (Online)",
+            "Businesses which Receive Disclosure Statements"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18256",
+      "electionLinks": {
+        "localOfficials": "https://elections.maryland.gov/about/county_boards.html",
+        "voterRegistration": "https://elections.maryland.gov/voter_registration/index.html",
+        "registrationLookup": "https://voterservices.elections.maryland.gov/VoterSearch"
+      },
+      "fec2026": {
+        "committeeCount": 10,
+        "qualifiedCount": 3,
+        "nonMajorCount": 2,
+        "totalReceipts": 5854822.38,
+        "totalCashOnHand": 524294.85
+      }
+    },
+    {
+      "code": "MA",
+      "slug": "ma",
+      "name": "Massachusetts",
+      "kind": "state",
+      "fecDirectoryPage": 70,
+      "disclosureAgencies": [
+        {
+          "name": "OFFICE OF CAMPAIGN AND POLITICAL FINANCE",
+          "url": "https://www.OCPF.us",
+          "responsibilities": [
+            "Campaign Finance Reports for State and County",
+            "Ensures Compliance with State Campaign Finance",
+            "Management of Online State Campaign Finance",
+            "Oversight of Public Employees’ Campaign Finance"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18261",
+      "electionLinks": {
+        "localOfficials": "https://www.sec.state.ma.us/divisions/elections/voter-resources/find-my-local-election-office.htm",
+        "voterRegistration": "https://www.sec.state.ma.us/OVR/",
+        "registrationLookup": "https://www.sec.state.ma.us/VoterRegistrationSearch/MyVoterRegStatus.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 14,
+        "qualifiedCount": 3,
+        "nonMajorCount": 3,
+        "totalReceipts": 256262890.24,
+        "totalCashOnHand": 119966.75
+      }
+    },
+    {
+      "code": "MI",
+      "slug": "mi",
+      "name": "Michigan",
+      "kind": "state",
+      "fecDirectoryPage": 73,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.michigan.gov/sos",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18266",
+      "electionLinks": {
+        "localOfficials": "https://mvic.sos.state.mi.us/Voter/Index/#yourclerk",
+        "voterRegistration": "https://mvic.sos.state.mi.us/RegisterVoter/Index",
+        "registrationLookup": "https://mvic.sos.state.mi.us/Voter/Index"
+      },
+      "fec2026": {
+        "committeeCount": 27,
+        "qualifiedCount": 13,
+        "nonMajorCount": 3,
+        "totalReceipts": 31097033.62,
+        "totalCashOnHand": 2195518.38
+      }
+    },
+    {
+      "code": "MN",
+      "slug": "mn",
+      "name": "Minnesota",
+      "kind": "state",
+      "fecDirectoryPage": 75,
+      "disclosureAgencies": [
+        {
+          "name": "CAMPAIGN FINANCE AND PUBLIC DISCLOSURE BOARD",
+          "url": "https://cfb.mn.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "State Personal Financial Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18271",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.state.mn.us/elections-voting/find-county-election-office/",
+        "voterRegistration": "https://www.sos.mn.gov/elections-voting/register-to-vote/",
+        "registrationLookup": "https://mnvotes.sos.mn.gov/voterstatuscheck/index"
+      },
+      "fec2026": {
+        "committeeCount": 19,
+        "qualifiedCount": 7,
+        "nonMajorCount": 2,
+        "totalReceipts": 27016207.33,
+        "totalCashOnHand": 1097442.6
+      }
+    },
+    {
+      "code": "MS",
+      "slug": "ms",
+      "name": "Mississippi",
+      "kind": "state",
+      "fecDirectoryPage": 77,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.sos.ms.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18276",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.ms.gov/index.php/elections-voting/county-election-information",
+        "voterRegistration": "https://www.sos.ms.gov/elections-voting/voter-registration-information",
+        "registrationLookup": "https://www.msegov.com/sos/voter_registration/amiregistered/Search"
+      },
+      "fec2026": {
+        "committeeCount": 10,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 3721760.85,
+        "totalCashOnHand": 586463.4
+      }
+    },
+    {
+      "code": "MO",
+      "slug": "mo",
+      "name": "Missouri",
+      "kind": "state",
+      "fecDirectoryPage": 79,
+      "disclosureAgencies": [
+        {
+          "name": "MISSOURI ETHICS COMMISSION",
+          "url": "https://www.mec.mo.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18281",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.mo.gov/elections/goVoteMissouri/localelectionauthority",
+        "voterRegistration": "https://s1.sos.mo.gov/elections/voterregistration/",
+        "registrationLookup": "https://voteroutreach.sos.mo.gov/portal"
+      },
+      "fec2026": {
+        "committeeCount": 5,
+        "qualifiedCount": 4,
+        "nonMajorCount": 0,
+        "totalReceipts": 4030340.12,
+        "totalCashOnHand": 179761.71
+      }
+    },
+    {
+      "code": "MT",
+      "slug": "mt",
+      "name": "Montana",
+      "kind": "state",
+      "fecDirectoryPage": 81,
+      "disclosureAgencies": [
+        {
+          "name": "COMMISSIONER OF POLITICAL PRACTICES",
+          "url": "https://politicalpractices.mt.gov/",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18286",
+      "electionLinks": {
+        "localOfficials": "https://votemt.gov/voter-resources/",
+        "voterRegistration": "https://votemt.gov/",
+        "registrationLookup": "https://prodvoterportal.mt.gov/WhereToVote.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 5389808.83,
+        "totalCashOnHand": 858880.99
+      }
+    },
+    {
+      "code": "NE",
+      "slug": "ne",
+      "name": "Nebraska",
+      "kind": "state",
+      "fecDirectoryPage": 82,
+      "disclosureAgencies": [
+        {
+          "name": "ACCOUNTABILITY AND DISCLOSURE COMMISSION",
+          "url": "https://nadc.nebraska.gov/",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18291",
+      "electionLinks": {
+        "localOfficials": "https://sos.nebraska.gov/elections/election-officials-contact-information",
+        "voterRegistration": "https://www.nebraska.gov/apps-sos-voter-registration/",
+        "registrationLookup": "https://www.votercheck.necvr.ne.gov/VoterView"
+      },
+      "fec2026": {
+        "committeeCount": 9,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 5069983.69,
+        "totalCashOnHand": 422816.04
+      }
+    },
+    {
+      "code": "NV",
+      "slug": "nv",
+      "name": "Nevada",
+      "kind": "state",
+      "fecDirectoryPage": 83,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.nvsos.gov/sos",
+          "responsibilities": [
+            "State Campaign Finance Reports (Online)"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18296",
+      "electionLinks": {
+        "localOfficials": "https://www.nvsos.gov/sos/elections/voters/county-clerk-contact-information",
+        "voterRegistration": "https://www.nvsos.gov/SOSVoterServices/start.aspx",
+        "registrationLookup": "https://www.nvsos.gov/votersearch/"
+      },
+      "fec2026": {
+        "committeeCount": 7,
+        "qualifiedCount": 3,
+        "nonMajorCount": 3,
+        "totalReceipts": 8018556.44,
+        "totalCashOnHand": 1150491.42
+      }
+    },
+    {
+      "code": "NH",
+      "slug": "nh",
+      "name": "New Hampshire",
+      "kind": "state",
+      "fecDirectoryPage": 85,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.nh.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18301",
+      "electionLinks": {
+        "localOfficials": "https://app.sos.nh.gov/clerkinformation",
+        "voterRegistration": "https://www.sos.nh.gov/elections/register-vote",
+        "registrationLookup": "https://app.sos.nh.gov/viphome"
+      },
+      "fec2026": {
+        "committeeCount": 4,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 8737553.13,
+        "totalCashOnHand": 554798.74
+      }
+    },
+    {
+      "code": "NJ",
+      "slug": "nj",
+      "name": "New Jersey",
+      "kind": "state",
+      "fecDirectoryPage": 86,
+      "disclosureAgencies": [
+        {
+          "name": "ELECTION LAW ENFORCEMENT COMMISSION",
+          "url": "https://www.elec.nj.gov/",
+          "responsibilities": [
+            "State and Local Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18306",
+      "electionLinks": {
+        "localOfficials": "https://www.state.nj.us/state/elections/vote-county-election-officials.shtml",
+        "voterRegistration": "https://www.nj.gov/state/elections/voter-registration.shtml",
+        "registrationLookup": "https://voter.svrs.nj.gov/registration-check"
+      },
+      "fec2026": {
+        "committeeCount": 8,
+        "qualifiedCount": 2,
+        "nonMajorCount": 3,
+        "totalReceipts": 14061430.68,
+        "totalCashOnHand": 1337015.98
+      }
+    },
+    {
+      "code": "NM",
+      "slug": "nm",
+      "name": "New Mexico",
+      "kind": "state",
+      "fecDirectoryPage": 88,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.sos.state.nm.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18311",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.state.nm.us/voting-and-elections/voter-information-portal/county-clerk-information/",
+        "voterRegistration": "https://portal1.sos.nm.gov/OVR/(S(nel0i5cslfc0p1i1q3pa4lle))/WebPages/InstructionsStep1.aspx",
+        "registrationLookup": "https://voterportal.servis.sos.state.nm.us/WhereToVote.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 5,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 5718690.56,
+        "totalCashOnHand": 378429.74
+      }
+    },
+    {
+      "code": "NY",
+      "slug": "ny",
+      "name": "New York",
+      "kind": "state",
+      "fecDirectoryPage": 89,
+      "disclosureAgencies": [
+        {
+          "name": "STATE BOARD OF ELECTIONS",
+          "url": "https://www.elections.ny.gov",
+          "responsibilities": [
+            "State and Local Campaign Finance Reports"
+          ]
+        },
+        {
+          "name": "NEW YORK CITY BOARD OF ELECTIONS",
+          "url": "https://vote.nyc",
+          "responsibilities": [
+            "City Campaign Finance Reports"
+          ]
+        },
+        {
+          "name": "NEW YORK CITY CAMPAIGN FINANCE BOARD",
+          "url": "http://www.nyccfb.info",
+          "responsibilities": [
+            "City Campaign Finance Reports",
+            "(For Candidates for Mayor,",
+            "Voter Assistance and Engagement"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18316",
+      "electionLinks": {
+        "localOfficials": "https://www.elections.ny.gov/CountyBoards.html",
+        "voterRegistration": "https://elections.ny.gov/register-vote#VoteRegForm",
+        "registrationLookup": "https://voterlookup.elections.ny.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 23,
+        "qualifiedCount": 6,
+        "nonMajorCount": 8,
+        "totalReceipts": 28254808.28,
+        "totalCashOnHand": 4530680.52
+      }
+    },
+    {
+      "code": "NC",
+      "slug": "nc",
+      "name": "North Carolina",
+      "kind": "state",
+      "fecDirectoryPage": 93,
+      "disclosureAgencies": [
+        {
+          "name": "STATE BOARD OF ELECTIONS",
+          "url": "https://www.ncsbe.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Campaign Finance Education",
+            "Federal Campaign Finance Reports (Online via FEC.gov)",
+            "Training for Campaign Treasurers"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18321",
+      "electionLinks": {
+        "localOfficials": "https://vt.ncsbe.gov/BOEInfo/",
+        "voterRegistration": "https://www.ncsbe.gov/registering/how-register",
+        "registrationLookup": "https://vt.ncsbe.gov/RegLkup/"
+      },
+      "fec2026": {
+        "committeeCount": 11,
+        "qualifiedCount": 3,
+        "nonMajorCount": 2,
+        "totalReceipts": 33740902.9,
+        "totalCashOnHand": 1312492.58
+      }
+    },
+    {
+      "code": "ND",
+      "slug": "nd",
+      "name": "North Dakota",
+      "kind": "state",
+      "fecDirectoryPage": 95,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.sos.nd.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18326",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.nd.gov/elections/voter/current-officials/county-election-officials",
+        "voterRegistration": null,
+        "registrationLookup": null
+      },
+      "fec2026": {
+        "committeeCount": 2,
+        "qualifiedCount": 2,
+        "nonMajorCount": 0,
+        "totalReceipts": 2304047.12,
+        "totalCashOnHand": 26655.52
+      }
+    },
+    {
+      "code": "MP",
+      "slug": "mp",
+      "name": "Northern Mariana Islands",
+      "kind": "territory",
+      "fecDirectoryPage": 96,
+      "disclosureAgencies": [
+        {
+          "name": "COMMONWEALTH ELECTION COMMISSION",
+          "url": "https://www.votecnmi.gov.mp",
+          "responsibilities": [
+            "Territorial Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=20291",
+      "electionLinks": {
+        "localOfficials": null,
+        "voterRegistration": "https://www.votecnmi.gov.mp/downloads/registration_package-f.pdf",
+        "registrationLookup": "https://www.votecnmi.gov.mp/voter/are-you-a-registered-voter.php"
+      },
+      "fec2026": {
+        "committeeCount": 1,
+        "qualifiedCount": 0,
+        "nonMajorCount": 0,
+        "totalReceipts": 241308.48,
+        "totalCashOnHand": 56797.31
+      }
+    },
+    {
+      "code": "OH",
+      "slug": "oh",
+      "name": "Ohio",
+      "kind": "state",
+      "fecDirectoryPage": 98,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://www.ohiosos.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Voting Accessibility",
+            "Federal Campaign Finance Reports (Online via FEC.gov)",
+            "State Campaign Finance Reports (Statewide Candidates, PACs and Party Committees)"
+          ]
+        },
+        {
+          "name": "OHIO ELECTIONS COMMISSION",
+          "url": "https://elc.ohio.gov",
+          "responsibilities": [
+            "State Campaign Finance and Campaign Practices"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18331",
+      "electionLinks": {
+        "localOfficials": "https://www.ohiosos.gov/elections/elections-officials/county-boards-of-elections-directory/",
+        "voterRegistration": "https://olvr.ohiosos.gov/",
+        "registrationLookup": "https://voterlookup.ohiosos.gov/voterlookup.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 17,
+        "qualifiedCount": 5,
+        "nonMajorCount": 2,
+        "totalReceipts": 27730425.64,
+        "totalCashOnHand": 3755414.36
+      }
+    },
+    {
+      "code": "OK",
+      "slug": "ok",
+      "name": "Oklahoma",
+      "kind": "state",
+      "fecDirectoryPage": 101,
+      "disclosureAgencies": [
+        {
+          "name": "ETHICS COMMISSION",
+          "url": "https://oklahoma.gov/ethics",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18336",
+      "electionLinks": {
+        "localOfficials": "https://oklahoma.gov/elections/about-us/county-election-boards/county-election-board-directory.html",
+        "voterRegistration": "https://www.oklahoma.gov/elections/voter-registration/register-to-vote.html",
+        "registrationLookup": "https://okvoterportal.okelections.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 4,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 2839198.05,
+        "totalCashOnHand": 110417.53
+      }
+    },
+    {
+      "code": "OR",
+      "slug": "or",
+      "name": "Oregon",
+      "kind": "state",
+      "fecDirectoryPage": 103,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.oregon.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18341",
+      "electionLinks": {
+        "localOfficials": "https://sos.oregon.gov/elections/pages/countyofficials.aspx",
+        "voterRegistration": "https://sos.oregon.gov/elections/Pages/registration.aspx",
+        "registrationLookup": "https://secure.sos.state.or.us/orestar/vr/showVoterSearch.do?lang=eng"
+      },
+      "fec2026": {
+        "committeeCount": 4,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 5818718.59,
+        "totalCashOnHand": 618745.13
+      }
+    },
+    {
+      "code": "PA",
+      "slug": "pa",
+      "name": "Pennsylvania",
+      "kind": "state",
+      "fecDirectoryPage": 105,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF THE COMMONWEALTH",
+          "url": "https://www.pa.gov/agencies/dos",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Electronic Filings"
+          ]
+        },
+        {
+          "name": "PHILADELPHIA BOARD OF ETHICS",
+          "url": "https://www.phila.gov/departments/board-of-ethics",
+          "responsibilities": [
+            "City Campaign Finance Guide",
+            "City Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18346",
+      "electionLinks": {
+        "localOfficials": "https://www.vote.pa.gov/Resources/Pages/Contact-Your-Election-Officials.aspx",
+        "voterRegistration": "https://www.pavoterservices.pa.gov/Pages/VoterRegistrationApplication.aspx",
+        "registrationLookup": "https://www.pavoterservices.pa.gov/Pages/voterregistrationstatus.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 23,
+        "qualifiedCount": 3,
+        "nonMajorCount": 6,
+        "totalReceipts": 21314415.79,
+        "totalCashOnHand": 1202946.83
+      }
+    },
+    {
+      "code": "PR",
+      "slug": "pr",
+      "name": "Puerto Rico",
+      "kind": "territory",
+      "fecDirectoryPage": 107,
+      "disclosureAgencies": [
+        {
+          "name": "OFFICE OF THE ELECTORAL COMPTROLLER",
+          "url": "https://oce.pr.gov/",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18431",
+      "electionLinks": {
+        "localOfficials": null,
+        "voterRegistration": "https://www.ceepur.org/ere/index.html",
+        "registrationLookup": "https://consulta.ceepur.org/"
+      },
+      "fec2026": {
+        "committeeCount": 2,
+        "qualifiedCount": 0,
+        "nonMajorCount": 1,
+        "totalReceipts": 567282.85,
+        "totalCashOnHand": 45131
+      }
+    },
+    {
+      "code": "RI",
+      "slug": "ri",
+      "name": "Rhode Island",
+      "kind": "state",
+      "fecDirectoryPage": 109,
+      "disclosureAgencies": [
+        {
+          "name": "STATE BOARD OF ELECTIONS",
+          "url": "https://elections.ri.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Information Technology"
+          ]
+        },
+        {
+          "name": "LEGISLATIVE REFERENCE",
+          "url": "https://www.sos.ri.gov/divisions/Civics-And-Education/state-library",
+          "responsibilities": [
+            "Election/Campaign Finance Laws"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18351",
+      "electionLinks": {
+        "localOfficials": "https://elections.ri.gov/canvassers/",
+        "voterRegistration": "https://vote.sos.ri.gov/Home/RegistertoVote?ActiveFlag=1",
+        "registrationLookup": "https://vote.sos.ri.gov/Home/UpdateVoterRecord?ActiveFlag=0"
+      },
+      "fec2026": {
+        "committeeCount": 2,
+        "qualifiedCount": 2,
+        "nonMajorCount": 0,
+        "totalReceipts": 2655268.56,
+        "totalCashOnHand": 292035.1
+      }
+    },
+    {
+      "code": "SC",
+      "slug": "sc",
+      "name": "South Carolina",
+      "kind": "state",
+      "fecDirectoryPage": 111,
+      "disclosureAgencies": [
+        {
+          "name": "STATE ETHICS COMMISSION",
+          "url": "https://ethics.sc.gov",
+          "responsibilities": [
+            "State Campaign Disclosure Reports (Online)",
+            "Enforcement of Ethics, Campaign Finance and"
+          ]
+        },
+        {
+          "name": "STATE LEGISLATURE",
+          "url": "https://www.scstatehouse.gov/senate.php",
+          "responsibilities": [
+            "State Campaign Finance and Limited Personal",
+            "State Campaign Finance and Personal Financial"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18356",
+      "electionLinks": {
+        "localOfficials": "https://scvotes.gov/contact/county-voter-registration-election-offices/",
+        "voterRegistration": "https://scvotes.gov/voters/register-to-vote/",
+        "registrationLookup": "https://vrems.scvotes.sc.gov/Voter/Login?PageMode=VoterInformation"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 3,
+        "nonMajorCount": 1,
+        "totalReceipts": 10749722.81,
+        "totalCashOnHand": 437942.96
+      }
+    },
+    {
+      "code": "SD",
+      "slug": "sd",
+      "name": "South Dakota",
+      "kind": "state",
+      "fecDirectoryPage": 113,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sdsos.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "State Initiative/Referendum Campaign Finance"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18361",
+      "electionLinks": {
+        "localOfficials": "https://vip.sdsos.gov/CountyAuditors.aspx",
+        "voterRegistration": "https://sdsos.gov/elections-voting/voting/register-to-vote/default.aspx",
+        "registrationLookup": "https://vip.sdsos.gov/viplogin.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 0,
+        "totalReceipts": 1391764.91,
+        "totalCashOnHand": 106306.98
+      }
+    },
+    {
+      "code": "TN",
+      "slug": "tn",
+      "name": "Tennessee",
+      "kind": "state",
+      "fecDirectoryPage": 114,
+      "disclosureAgencies": [
+        {
+          "name": "BUREAU OF ETHICS AND CAMPAIGN FINANCE",
+          "url": "https://www.tn.gov/becf.html",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18366",
+      "electionLinks": {
+        "localOfficials": "https://tnsos.org/elections/election_commissions.php",
+        "voterRegistration": "https://ovr.govote.tn.gov/",
+        "registrationLookup": "https://tnmap.tn.gov/voterlookup/"
+      },
+      "fec2026": {
+        "committeeCount": 8,
+        "qualifiedCount": 2,
+        "nonMajorCount": 3,
+        "totalReceipts": 7005412.89,
+        "totalCashOnHand": 429918.43
+      }
+    },
+    {
+      "code": "TX",
+      "slug": "tx",
+      "name": "Texas",
+      "kind": "state",
+      "fecDirectoryPage": 116,
+      "disclosureAgencies": [
+        {
+          "name": "TEXAS ETHICS COMMISSION",
+          "url": "https://www.ethics.state.tx.us",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18371",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.texas.gov/elections/election-officials-and-officeholders",
+        "voterRegistration": "https://www.votetexas.gov/register-to-vote/index.html",
+        "registrationLookup": "https://teamrv-mvp.sos.texas.gov/MVP/mvp.do"
+      },
+      "fec2026": {
+        "committeeCount": 39,
+        "qualifiedCount": 9,
+        "nonMajorCount": 3,
+        "totalReceipts": 42493152.12,
+        "totalCashOnHand": -187323.55
+      }
+    },
+    {
+      "code": "UT",
+      "slug": "ut",
+      "name": "Utah",
+      "kind": "state",
+      "fecDirectoryPage": 118,
+      "disclosureAgencies": [
+        {
+          "name": "LIEUTENANT GOVERNOR",
+          "url": "https://www.utah.gov/ltgovernor/",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18376",
+      "electionLinks": {
+        "localOfficials": "https://vote.utah.gov/contact-your-county-election-officials/",
+        "voterRegistration": "https://vote.utah.gov/register-to-vote-or-update-your-voter-registration/",
+        "registrationLookup": "https://votesearch.utah.gov/voter-search/search/search-by-voter/voter-info"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 0,
+        "totalReceipts": 4370973.89,
+        "totalCashOnHand": 312072.94
+      }
+    },
+    {
+      "code": "VT",
+      "slug": "vt",
+      "name": "Vermont",
+      "kind": "state",
+      "fecDirectoryPage": 120,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.vermont.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Federal Campaign Finance Reports (Online via FEC.gov)"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18381",
+      "electionLinks": {
+        "localOfficials": "https://sos.vermont.gov/elections/town-clerks/",
+        "voterRegistration": "https://sos.vermont.gov/elections/voters/registration/",
+        "registrationLookup": "https://mvp.vermont.gov/"
+      },
+      "fec2026": {
+        "committeeCount": 4,
+        "qualifiedCount": 2,
+        "nonMajorCount": 1,
+        "totalReceipts": 1756322.79,
+        "totalCashOnHand": 172070.4
+      }
+    },
+    {
+      "code": "VA",
+      "slug": "va",
+      "name": "Virginia",
+      "kind": "state",
+      "fecDirectoryPage": 122,
+      "disclosureAgencies": [
+        {
+          "name": "DEPARTMENT OF ELECTIONS",
+          "url": "https://www.elections.virginia.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports",
+            "Federal Campaign Finance Reports (Online via FEC.gov)"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18386",
+      "electionLinks": {
+        "localOfficials": "https://vote.elections.virginia.gov/VoterInformation/PublicContactLookup",
+        "voterRegistration": "https://www.elections.virginia.gov/registration/how-to-register/",
+        "registrationLookup": "https://vote.elections.virginia.gov/VoterInformation/Lookup/status"
+      },
+      "fec2026": {
+        "committeeCount": 36,
+        "qualifiedCount": 15,
+        "nonMajorCount": 5,
+        "totalReceipts": 23236889.63,
+        "totalCashOnHand": 1879838.17
+      }
+    },
+    {
+      "code": "VI",
+      "slug": "vi",
+      "name": "U.S. Virgin Islands",
+      "kind": "territory",
+      "fecDirectoryPage": 124,
+      "disclosureAgencies": [
+        {
+          "name": "SUPERVISOR OF ELECTIONS",
+          "url": "https://www.vivote.gov",
+          "responsibilities": [
+            "Local Campaign Disclosure Reporting"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18436",
+      "electionLinks": {
+        "localOfficials": null,
+        "voterRegistration": "https://vivote.gov/voters/register-to-vote/",
+        "registrationLookup": "https://app.vivote.gov/lookup"
+      },
+      "fec2026": {
+        "committeeCount": 1,
+        "qualifiedCount": 0,
+        "nonMajorCount": 0,
+        "totalReceipts": 270065.33,
+        "totalCashOnHand": 11463.72
+      }
+    },
+    {
+      "code": "WA",
+      "slug": "wa",
+      "name": "Washington",
+      "kind": "state",
+      "fecDirectoryPage": 126,
+      "disclosureAgencies": [
+        {
+          "name": "WASHINGTON PUBLIC DISCLOSURE COMMISSION",
+          "url": "https://www.pdc.wa.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports (Online)"
+          ]
+        },
+        {
+          "name": "SEATTLE ETHICS AND ELECTIONS COMMISSION",
+          "url": "https://www.seattle.gov/ethics",
+          "responsibilities": [
+            "City Campaign Finance Reports (Online)"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18391",
+      "electionLinks": {
+        "localOfficials": "https://www.sos.wa.gov/elections/auditors/",
+        "voterRegistration": "https://olvr.votewa.gov/olvr2024/landing.aspx",
+        "registrationLookup": "https://voter.votewa.gov/portal2023/login.aspx"
+      },
+      "fec2026": {
+        "committeeCount": 8,
+        "qualifiedCount": 2,
+        "nonMajorCount": 5,
+        "totalReceipts": 11678975.18,
+        "totalCashOnHand": 331217.16
+      }
+    },
+    {
+      "code": "WV",
+      "slug": "wv",
+      "name": "West Virginia",
+      "kind": "state",
+      "fecDirectoryPage": 128,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.wv.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports (Online)"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18396",
+      "electionLinks": {
+        "localOfficials": "https://sos.wv.gov/elections/Pages/CountyClerkDirectory.aspx",
+        "voterRegistration": "https://ovr.sos.wv.gov/Register/Landing#Qualifications",
+        "registrationLookup": "https://apps.sos.wv.gov/Elections/voter/amiregisteredtovote"
+      },
+      "fec2026": {
+        "committeeCount": 3,
+        "qualifiedCount": 2,
+        "nonMajorCount": 0,
+        "totalReceipts": 2665495.34,
+        "totalCashOnHand": 92728.09
+      }
+    },
+    {
+      "code": "WI",
+      "slug": "wi",
+      "name": "Wisconsin",
+      "kind": "state",
+      "fecDirectoryPage": 130,
+      "disclosureAgencies": [
+        {
+          "name": "WISCONSIN ETHICS COMMISSION",
+          "url": "https://cfis.wi.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18401",
+      "electionLinks": {
+        "localOfficials": "https://elections.wi.gov/clerks/directory",
+        "voterRegistration": "https://myvote.wi.gov/en-us/Register-To-Vote",
+        "registrationLookup": "https://myvote.wi.gov/en-us/My-Voter-Info"
+      },
+      "fec2026": {
+        "committeeCount": 15,
+        "qualifiedCount": 6,
+        "nonMajorCount": 0,
+        "totalReceipts": 38465392.31,
+        "totalCashOnHand": 2253464.84
+      }
+    },
+    {
+      "code": "WY",
+      "slug": "wy",
+      "name": "Wyoming",
+      "kind": "state",
+      "fecDirectoryPage": 132,
+      "disclosureAgencies": [
+        {
+          "name": "SECRETARY OF STATE",
+          "url": "https://sos.wyo.gov",
+          "responsibilities": [
+            "State Campaign Finance Reports"
+          ]
+        }
+      ],
+      "eacPortalUrl": "https://www.eac.gov/voters/register-and-vote-in-your-state?field_state_target_id=18406",
+      "electionLinks": {
+        "localOfficials": "https://sos.wyo.gov/Elections/Docs/WYCountyClerks.pdf",
+        "voterRegistration": "https://sos.wyo.gov/Elections/State/RegisteringToVote.aspx",
+        "registrationLookup": "https://sos.wyo.gov/Elections/Docs/WYCountyClerks.pdf"
+      },
+      "fec2026": {
+        "committeeCount": 2,
+        "qualifiedCount": 2,
+        "nonMajorCount": 0,
+        "totalReceipts": 1446479.7,
+        "totalCashOnHand": 144649.27
+      }
+    }
+  ]
+}
