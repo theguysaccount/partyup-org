@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Newsreader } from 'next/font/google';
 import Script from 'next/script';
 import { SiteHeader } from '@/components/SiteHeader';
 import { SiteFooter } from '@/components/SiteFooter';
+import { fecDataset } from '@/lib/fec-data';
 import './globals.css';
 
 const geistSans = Geist({
@@ -31,8 +32,7 @@ export const metadata: Metadata = {
     default: 'PARTYUP.ORG — Complete Political Party Infrastructure & Official FEC Registry',
     template: '%s | PARTYUP.ORG',
   },
-  description:
-    'Search all 629 active 2026 FEC political party committees, inspect real filed PDFs and cycle financials, navigate all 56 U.S. election authorities, check 2025–2026 statutory contribution limits, and prepare Form 1, IRS 527, petition, and bylaws packets.',
+  description: `Search all ${fecDataset.summary.totalCommittees} active 2026 FEC political party committees, inspect real filed PDFs and cycle financials, navigate all 56 U.S. election authorities, compare 50-state ballot access statutes, and prepare Form 1, IRS 527, banking, disclaimer, petition, and bylaws packets.`,
   openGraph: {
     type: 'website',
     siteName: 'PARTYUP.ORG',
@@ -52,8 +52,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'PARTYUP.ORG — Complete Political Party Infrastructure',
-    description:
-      'Live 2026 FEC party registry (629 committees), 56 U.S. election authorities, 2025–2026 contribution limits, Form 1 prep, and organizer workspace.',
+    description: `Live 2026 FEC party registry (${fecDataset.summary.totalCommittees} committees), 50-state ballot access matrix, 10-step Start-a-Party wizard, contribution limits, and 9-tab organizer workspace.`,
     images: ['https://partyup.org/opengraph-image'],
   },
   alternates: {

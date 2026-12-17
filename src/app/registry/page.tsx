@@ -7,8 +7,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: '2026 U.S. Political Party Committee Registry (Official FEC Data)',
-  description:
-    'Search, filter, and download all 629 active 2026 FEC-registered political party committees (Democratic, Republican, Libertarian, Working Families, Green, Reform, Forward, Independent) with real receipts, disbursements, cash on hand, and live OpenFEC PDF lookups.',
+  description: `Search, filter, and download all ${fecDataset.summary.totalCommittees} active 2026 FEC-registered political party committees (Democratic, Republican, Libertarian, Working Families, Green, Reform, Forward, Independent) with real receipts, disbursements, cash on hand, and live OpenFEC PDF lookups.`,
   alternates: {
     canonical: 'https://partyup.org/registry',
   },

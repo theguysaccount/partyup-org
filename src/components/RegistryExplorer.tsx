@@ -130,7 +130,7 @@ export function RegistryExplorer({
                 setQuery(e.target.value);
                 setPageSize(50);
               }}
-              placeholder="Filter 629 active 2026 committees or query live FEC (name, C00 ID, treasurer, city, party)…"
+              placeholder={`Filter ${committees.length} active 2026 committees or query live FEC (name, C00 ID, treasurer, city, party)…`}
               className="w-full pl-10 pr-4 py-2.5 border border-slate-300 focus:border-[#1d4ed8] focus:outline-none text-sm"
             />
           </div>
@@ -164,7 +164,7 @@ export function RegistryExplorer({
               }}
               className="w-full border border-slate-300 bg-white px-3 py-2 text-xs font-medium"
             >
-              <option value="all">All FEC Party Blocs (629)</option>
+              <option value="all">All FEC Party Blocs ({committees.length})</option>
               <option value="named_minor_or_independent">Named Minor &amp; Independent Parties</option>
               <option value="democratic">Democratic (DEM / DFL)</option>
               <option value="republican">Republican (REP / GOP)</option>

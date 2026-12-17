@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Check, ShieldCheck, Users } from 'lucide-react';
+import { fecDataset } from '@/lib/fec-data';
 
 export const revalidate = false;
 
@@ -79,7 +80,7 @@ export default function NetworkPage() {
                 href="/registry"
                 className="inline-flex items-center gap-2 border border-[#0b1220] px-5 py-3 text-xs font-mono font-bold uppercase"
               >
-                <span>Browse All 629 Official FEC Committees</span>
+                <span>Browse All {fecDataset.summary.totalCommittees} Official FEC Committees</span>
               </Link>
             </div>
           </div>

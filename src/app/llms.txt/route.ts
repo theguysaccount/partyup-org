@@ -29,7 +29,7 @@ PartyUp.org never labels a government action complete unless an official governm
 - Home & Instant FEC Search: https://partyup.org/
 - Start-a-Party 10-Step Interactive Launch Wizard: https://partyup.org/start
 - 50-State + DC New Political Party Ballot Access Matrix: https://partyup.org/ballot-access
-- 2026 U.S. Political Party Committee Registry (629 committees + live OpenFEC search): https://partyup.org/registry
+- 2026 U.S. Political Party Committee Registry (${s.totalCommittees} committees + live OpenFEC search): https://partyup.org/registry
 - Side-by-Side 2026 FEC Committee Comparator: https://partyup.org/compare
 - 56 U.S. State & Territorial Authorities Directory: https://partyup.org/states
 - Individual Committee Dossiers (with live FEC filed PDFs): https://partyup.org/committee/C00255695
@@ -50,6 +50,7 @@ PartyUp.org never labels a government action complete unless an official governm
 - 2026 FEC Party Committees CSV: https://partyup.org/data/fec-party-committees-2026.csv
 - 2026 FEC Party Committees JSON: https://partyup.org/data/fec-party-committees-2026.json
 - 56-Jurisdiction Official Agencies JSON: https://partyup.org/data/state-election-authorities-56.json
+- 50-State + DC Ballot Access Statutes JSON: https://partyup.org/data/ballot-access-51-statutes.json
 - Live OpenFEC Search API: https://partyup.org/api/fec?query=<term>
 - Live OpenFEC Committee Filings & PDFs API: https://partyup.org/api/fec?committeeId=<C00000000>
 

@@ -93,7 +93,7 @@ export function StartPartyWizardClient({
           ? `WARNING: "${partyName}" has ${wordCount} words, exceeding ${wordLimitRule?.citation}.`
           : nameConflicts.length > 0
             ? `${nameConflicts.length} active 2026 FEC committee(s) share those distinctive words — review below.`
-            : 'No exact token collision detected across 629 active 2026 FEC party committees.',
+            : `No exact token collision detected across ${existingCommittees.length} active 2026 FEC party committees.`,
         actionLabel: 'Search Full FEC Registry',
         actionHref: `/registry${partyName ? `?q=${encodeURIComponent(partyName)}` : ''}`,
       },

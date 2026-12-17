@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { LOCALES, LOCALE_CODES } from '@/lib/locales';
+import { fecDataset } from '@/lib/fec-data';
 import { SpectrumBar } from './SpectrumBar';
 
 export function SiteFooter() {
@@ -30,7 +31,7 @@ export function SiteFooter() {
           <ul className="space-y-2 text-sm">
             <li><Link href="/start" className="hover:text-white transition-colors">Start-a-Party 10-Step Wizard</Link></li>
             <li><Link href="/ballot-access" className="hover:text-white transition-colors">50-State Ballot Access Matrix</Link></li>
-            <li><Link href="/registry" className="hover:text-white transition-colors">2026 FEC Party Registry (629)</Link></li>
+            <li><Link href="/registry" className="hover:text-white transition-colors">2026 FEC Party Registry ({fecDataset.summary.totalCommittees})</Link></li>
             <li><Link href="/compare" className="hover:text-white transition-colors">Compare Committees Side-by-Side</Link></li>
             <li><Link href="/states" className="hover:text-white transition-colors">56 Jurisdiction Authorities</Link></li>
             <li><Link href="/network" className="hover:text-white transition-colors">Participating Party Network</Link></li>

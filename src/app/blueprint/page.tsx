@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, BadgeCheck, CircleDashed } from 'lucide-react';
+import { fecDataset } from '@/lib/fec-data';
 
 export const revalidate = false;
 
@@ -20,7 +21,7 @@ export default function BlueprintPage() {
       status: 'CONNECTED NOW',
       connected: true,
       title: '2026 FEC Bulk Party Master & Financials',
-      desc: 'All 629 active 2025–2026 federal party committees (cm26.zip + webk26.zip) compiled with open CSV & JSON exports.',
+      desc: `All ${fecDataset.summary.totalCommittees} active 2025–2026 federal party committees (cm26.zip + webk26.zip) compiled with open CSV & JSON exports.`,
     },
     {
       num: '02',

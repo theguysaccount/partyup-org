@@ -29,8 +29,7 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: 'PARTYUP.ORG — Complete Political Party Infrastructure & Official FEC Registry',
-  description:
-    'Search all 629 active 2026 FEC political party committees, inspect real filed PDFs and cycle financials, navigate all 56 U.S. election authorities, check 2025–2026 statutory contribution limits, and prepare Form 1, IRS 527, petition, and bylaws packets.',
+  description: `Search all ${fecDataset.summary.totalCommittees} active 2026 FEC political party committees, inspect real filed PDFs and cycle financials, compare 50-state ballot access statutes, navigate all 56 U.S. election authorities, and launch a political party with statutory Form 1, IRS 527, banking, disclaimer, and bylaws tools.`,
   alternates: {
     canonical: 'https://partyup.org/',
     languages: buildHreflangMap(),
@@ -77,8 +76,7 @@ export default function HomePage() {
       '@context': 'https://schema.org',
       '@type': 'Dataset',
       name: '2026 U.S. Federal Political Party Committees & Financial Summaries',
-      description:
-        'All 629 active 2025-2026 cycle political party committees (FEC committee types X, Y, Z) compiled from official FEC bulk downloads (cm26.zip and webk26.zip).',
+      description: `All ${s.totalCommittees} active 2025-2026 cycle political party committees (FEC committee types X, Y, Z) compiled from official FEC bulk downloads (cm26.zip and webk26.zip).`,
       url: 'https://partyup.org/registry',
       creator: {
         '@type': 'Organization',
@@ -313,7 +311,7 @@ export default function HomePage() {
                   {
                     n: '01',
                     title: 'SEARCH',
-                    desc: 'Query all 629 active 2026 FEC party committees instantly or 3,713+ live via api.open.fec.gov',
+                    desc: `Query all ${s.totalCommittees} active 2026 FEC party committees instantly or 3,713+ live via api.open.fec.gov`,
                     href: '/registry',
                     icon: Landmark,
                   },

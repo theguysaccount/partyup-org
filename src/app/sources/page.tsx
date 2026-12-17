@@ -44,13 +44,15 @@ export default function SourcesPage() {
             {formatDate(fecDataset.metadata.latestCoverageDate)} · Street addresses excluded for
             privacy hygiene.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
             <a
               href="/data/fec-party-committees-2026.csv"
               className="p-4 border border-[#0b1220] hover:bg-[#0b1220] hover:text-white transition-colors block"
             >
               <span className="font-mono text-xs font-bold block">fec-party-committees-2026.csv</span>
-              <span className="text-xs opacity-80 mt-1 block">All 629 active 2026 FEC party committees</span>
+              <span className="text-xs opacity-80 mt-1 block">
+                All {fecDataset.summary.totalCommittees} active 2026 FEC party committees
+              </span>
             </a>
             <a
               href="/data/fec-party-committees-2026.json"
@@ -65,6 +67,13 @@ export default function SourcesPage() {
             >
               <span className="font-mono text-xs font-bold block">state-election-authorities-56.json</span>
               <span className="text-xs opacity-80 mt-1 block">56 jurisdictions · FEC Directory + EAC</span>
+            </a>
+            <a
+              href="/data/ballot-access-51-statutes.json"
+              className="p-4 border border-[#0b1220] hover:bg-[#0b1220] hover:text-white transition-colors block"
+            >
+              <span className="font-mono text-xs font-bold block">ballot-access-51-statutes.json</span>
+              <span className="text-xs opacity-80 mt-1 block">50 states + DC statutory party recognition rules</span>
             </a>
           </div>
         </section>

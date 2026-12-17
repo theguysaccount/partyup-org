@@ -168,7 +168,7 @@ export function CompareCommitteesClient({
                 type="search"
                 value={search}
                 onChange={(e) => setSearch(e.target.value)}
-                placeholder={`Add committee (${selected.length}/4 selected) — search any of 629 active 2026 FEC party committees…`}
+                placeholder={`Add committee (${selected.length}/4 selected) — search any of ${committees.length} active 2026 FEC party committees…`}
                 className="w-full pl-10 pr-4 py-2.5 border border-slate-300 text-sm focus:border-[#1d4ed8] focus:outline-none"
               />
             </div>

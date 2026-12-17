@@ -910,7 +910,7 @@ export function PartyWorkspaceClient() {
                 href="/registry"
                 className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-white text-[#0b1220] text-xs font-mono font-bold uppercase shrink-0"
               >
-                <span>Browse All 629</span>
+                <span>Browse Official Registry</span>
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
             </div>

@@ -27,7 +27,7 @@ export default function ComparePage() {
             </span>
           </h1>
           <p className="text-sm sm:text-base text-slate-300 max-w-3xl leading-relaxed">
-            Benchmark any 2 to 4 active federal political party committees across all 629 official
+            Benchmark any 2 to 4 active federal political party committees across all {fecDataset.summary.totalCommittees} official
             2026 FEC filings — see real receipts, cash reserves, debts, and spending structures with
             shareable comparison URLs.
           </p>
