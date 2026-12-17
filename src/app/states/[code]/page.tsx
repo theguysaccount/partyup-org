@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ArrowLeft, ArrowRight, ArrowUpRight, Building2, Landmark, ShieldAlert } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ArrowUpRight, AlertTriangle, Building2, Landmark, Scale, ShieldAlert } from 'lucide-react';
 import {
   jurisdictionDataset,
   getJurisdictionByCode,
   getCommitteesByState,
   formatUsd,
 } from '@/lib/fec-data';
+import { getBallotAccessRule, PATHWAY_META } from '@/data/ballot-access-51';
 import { PetitionPlannerWidget } from '@/components/PetitionPlannerWidget';
 
 export const revalidate = false;
@@ -43,6 +44,7 @@ export default async function StateDetailPage({
   if (!j) notFound();
 
   const committees = getCommitteesByState(j.code);
+  const ballotRule = getBallotAccessRule(j.code);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -94,13 +96,21 @@ export default async function StateDetailPage({
                 committees headquartered in {j.name}.
               </p>
             </div>
-            <Link
-              href={`/workspace?jurisdiction=${j.code}`}
-              className="inline-flex items-center gap-2 bg-[#1d4ed8] hover:bg-[#2563eb] text-white px-5 py-3 text-xs font-mono font-bold uppercase tracking-[0.1em] shrink-0"
-            >
-              <span>Start {j.code} Party Workspace</span>
-              <ArrowRight className="w-4 h-4" />
-            </Link>
+            <div className="flex flex-wrap gap-2 shrink-0">
+              <Link
+                href={`/start?state=${j.code}`}
+                className="inline-flex items-center gap-2 bg-[#1d4ed8] hover:bg-[#2563eb] text-white px-5 py-3 text-xs font-mono font-bold uppercase tracking-[0.1em]"
+              >
+                <span>Start {j.code} Party Roadmap</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+              <Link
+                href={`/workspace?jurisdiction=${j.code}`}
+                className="inline-flex items-center gap-2 border border-white/25 hover:bg-white/10 text-white px-4 py-3 text-xs font-mono font-semibold uppercase tracking-[0.08em]"
+              >
+                <span>Open Workspace</span>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -135,6 +145,63 @@ export default async function StateDetailPage({
             </p>
           </div>
         </section>
+
+        {/* Verified Statutory Ballot Access & Party Recognition Card */}
+        {ballotRule && (
+          <section className="border-2 border-[#0b1220] bg-white">
+            <div className="px-5 py-4 bg-[#0b1220] text-white flex flex-wrap items-center justify-between gap-3">
+              <div className="flex items-center gap-2.5">
+                <Scale className="w-5 h-5 text-blue-400" />
+                <div>
+                  <p className="eyebrow text-emerald-300">
+                    STATUTORY PARTY QUALIFICATION · {ballotRule.statute}
+                  </p>
+                  <h2 className="text-lg font-bold">{ballotRule.pathwayLabel}</h2>
+                </div>
+              </div>
+              <span
+                className={`px-2.5 py-1 text-[11px] font-mono font-bold uppercase border ${PATHWAY_META[ballotRule.pathway].badgeClass}`}
+              >
+                {PATHWAY_META[ballotRule.pathway].short}
+              </span>
+            </div>
+            <div className="p-6 space-y-4">
+              <p className="text-sm sm:text-base text-[#0b1220] leading-relaxed">
+                <strong>Statutory Formula:</strong> {ballotRule.formula}
+              </p>
+              {ballotRule.geographicDistribution && (
+                <div className="p-3.5 bg-amber-50 border border-amber-300 flex items-start gap-2.5 text-xs text-amber-950">
+                  <AlertTriangle className="w-4 h-4 text-amber-700 shrink-0 mt-0.5" />
+                  <p>
+                    <strong>Geographic Distribution Mandate:</strong>{' '}
+                    {ballotRule.geographicDistribution}
+                  </p>
+                </div>
+              )}
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+                <div className="p-4 border border-slate-200 bg-[#f8fafc]">
+                  <span className="eyebrow text-slate-500 block mb-1">RETENTION / MAINTENANCE RULE</span>
+                  <p className="text-slate-700 leading-relaxed">{ballotRule.retentionRule}</p>
+                </div>
+                <div className="p-4 border border-slate-200 bg-[#f8fafc]">
+                  <span className="eyebrow text-slate-500 block mb-1">ORGANIZER NOTES &amp; TRAPS</span>
+                  <p className="text-slate-700 leading-relaxed">{ballotRule.organizationalNotes}</p>
+                </div>
+              </div>
+              <div className="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-slate-200 text-xs">
+                <span className="text-slate-500">
+                  Verify exact post-election turnout denominator &amp; petition template directly with {j.name}’s election authority before printing.
+                </span>
+                <Link
+                  href="/ballot-access"
+                  className="font-mono font-bold text-[#1d4ed8] hover:underline"
+                >
+                  Compare all 51 jurisdictions →
+                </Link>
+              </div>
+            </div>
+          </section>
+        )}
 
         {/* Official Authorities Grid */}
         <section className="grid grid-cols-1 lg:grid-cols-2 gap-6">
@@ -320,7 +387,10 @@ export default async function StateDetailPage({
         </section>
 
         {/* Embedded State Petition Drive Planner */}
-        <PetitionPlannerWidget defaultJurisdiction={j.name} />
+        <PetitionPlannerWidget
+          defaultJurisdiction={j.name}
+          defaultTarget={ballotRule?.statutoryFixedThreshold ?? 10000}
+        />
       </div>
     </main>
   );

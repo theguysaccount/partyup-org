@@ -27,14 +27,20 @@ PartyUp.org never labels a government action complete unless an official governm
 
 ## Core Pages & Interactive Tools
 - Home & Instant FEC Search: https://partyup.org/
+- Start-a-Party 10-Step Interactive Launch Wizard: https://partyup.org/start
+- 50-State + DC New Political Party Ballot Access Matrix: https://partyup.org/ballot-access
 - 2026 U.S. Political Party Committee Registry (629 committees + live OpenFEC search): https://partyup.org/registry
+- Side-by-Side 2026 FEC Committee Comparator: https://partyup.org/compare
 - 56 U.S. State & Territorial Authorities Directory: https://partyup.org/states
 - Individual Committee Dossiers (with live FEC filed PDFs): https://partyup.org/committee/C00255695
 - 2025–2026 FEC Party Contribution Limits & Prohibited-Source Screener: https://partyup.org/tools/contribution-limits
 - FEC Form 1 & IRS Section 527 Registration Planner: https://partyup.org/tools/form-1-prep
+- Committee Banking Resolution & IRS Section 527 EIN Kit: https://partyup.org/tools/banking-resolution
+- FEC 11 CFR 110.11 Paid-For-By Disclaimers & Donor Compliance Kit: https://partyup.org/tools/disclaimers
+- Party Launch Budget & Donor Pyramid Modeler: https://partyup.org/tools/launch-budget
 - Ballot Access Petition & Field Operations Calculator: https://partyup.org/tools/petition-calculator
 - Political Party Bylaws & Founding Charter Builder: https://partyup.org/tools/bylaws-builder
-- Private 7-Tab Local-First Party Workspace: https://partyup.org/workspace
+- Private 9-Tab Local-First Party Workspace: https://partyup.org/workspace
 - Participating Party Network Standard: https://partyup.org/network
 - Connection Map & Architecture Boundaries: https://partyup.org/blueprint
 - Official Sources & Methodology: https://partyup.org/sources

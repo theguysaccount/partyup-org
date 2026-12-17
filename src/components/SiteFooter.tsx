@@ -26,24 +26,29 @@ export function SiteFooter() {
         </div>
 
         <div className="md:col-span-3 space-y-2.5">
-          <h2 className="eyebrow text-white">Public Records & Hubs</h2>
+          <h2 className="eyebrow text-white">Launch &amp; Public Records</h2>
           <ul className="space-y-2 text-sm">
+            <li><Link href="/start" className="hover:text-white transition-colors">Start-a-Party 10-Step Wizard</Link></li>
+            <li><Link href="/ballot-access" className="hover:text-white transition-colors">50-State Ballot Access Matrix</Link></li>
             <li><Link href="/registry" className="hover:text-white transition-colors">2026 FEC Party Registry (629)</Link></li>
+            <li><Link href="/compare" className="hover:text-white transition-colors">Compare Committees Side-by-Side</Link></li>
             <li><Link href="/states" className="hover:text-white transition-colors">56 Jurisdiction Authorities</Link></li>
             <li><Link href="/network" className="hover:text-white transition-colors">Participating Party Network</Link></li>
-            <li><Link href="/sources" className="hover:text-white transition-colors">Official Sources & Open Data</Link></li>
-            <li><Link href="/blueprint" className="hover:text-white transition-colors">Connection Map & Boundaries</Link></li>
+            <li><Link href="/sources" className="hover:text-white transition-colors">Official Sources &amp; Open Data</Link></li>
           </ul>
         </div>
 
         <div className="md:col-span-3 space-y-2.5">
-          <h2 className="eyebrow text-white">Organizer Tools</h2>
+          <h2 className="eyebrow text-white">Organizer Compliance Tools</h2>
           <ul className="space-y-2 text-sm">
-            <li><Link href="/workspace" className="hover:text-white transition-colors">Private Party Workspace</Link></li>
+            <li><Link href="/workspace" className="hover:text-white transition-colors">9-Tab Private Party Workspace</Link></li>
             <li><Link href="/tools/contribution-limits" className="hover:text-white transition-colors">2025–2026 Contribution Limits</Link></li>
-            <li><Link href="/tools/form-1-prep" className="hover:text-white transition-colors">FEC Form 1 & IRS 527 Planner</Link></li>
+            <li><Link href="/tools/form-1-prep" className="hover:text-white transition-colors">FEC Form 1 &amp; IRS 527 Planner</Link></li>
+            <li><Link href="/tools/banking-resolution" className="hover:text-white transition-colors">Banking Resolution &amp; EIN Kit</Link></li>
+            <li><Link href="/tools/disclaimers" className="hover:text-white transition-colors">Paid-For-By Disclaimers &amp; Donor Kit</Link></li>
+            <li><Link href="/tools/launch-budget" className="hover:text-white transition-colors">Launch Budget &amp; Donor Pyramid</Link></li>
             <li><Link href="/tools/petition-calculator" className="hover:text-white transition-colors">Ballot Access Petition Planner</Link></li>
-            <li><Link href="/tools/bylaws-builder" className="hover:text-white transition-colors">Party Bylaws & Charter Builder</Link></li>
+            <li><Link href="/tools/bylaws-builder" className="hover:text-white transition-colors">Party Bylaws &amp; Charter Builder</Link></li>
           </ul>
         </div>
 

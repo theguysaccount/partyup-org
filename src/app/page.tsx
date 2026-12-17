@@ -3,19 +3,22 @@ import Link from 'next/link';
 import {
   ArrowRight,
   ArrowUpRight,
+  BarChart3,
   Building2,
   Calculator,
   ChevronRight,
   Database,
   FileCheck2,
   FileText,
+  FileWarning,
   Landmark,
   Link2,
   MapPin,
   ReceiptText,
+  Rocket,
   Scale,
   ShieldCheck,
-  Users,
+  Wallet,
 } from 'lucide-react';
 import { fecDataset, jurisdictionDataset, formatUsd, formatDate } from '@/lib/fec-data';
 import { CORE_FAQS, FEC_CONTRIBUTION_LIMITS_2025_2026, FEC_VERIFIED_DATE } from '@/data/fec-rules';
@@ -112,75 +115,111 @@ export default function HomePage() {
   const modules = [
     {
       num: '01',
-      badge: 'LIVE FEC DATA',
+      badge: 'FOUNDER GUIDE',
       badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-300',
-      title: '2026 FEC Party Registry',
-      desc: `Search all ${s.totalCommittees} active federal party committees, filter by state or party code, compare 2026 receipts and cash on hand, and download open CSV/JSON.`,
-      href: '/registry',
-      icon: Landmark,
+      title: 'Start-a-Party 10-Step Wizard',
+      desc: 'Enter your state, name, and budget to generate a statute-cited launch sequence with live FEC name collision and word-cap checks.',
+      href: '/start',
+      icon: Rocket,
     },
     {
       num: '02',
-      badge: '56 JURISDICTIONS',
+      badge: '50 STATES + DC',
       badgeClass: 'bg-blue-50 text-blue-800 border-blue-300',
-      title: 'State Election & Disclosure Hubs',
-      desc: `Every U.S. state, DC, and territory mapped to its named campaign finance office (FEC Directory) and official election authority (EAC) plus local 2026 FEC committees.`,
-      href: '/states',
+      title: '50-State Ballot Access Matrix',
+      desc: 'Compare statutory recognition pathways (filing-only, voter registration, petition, candidate-first), district spread traps, and retention rules.',
+      href: '/ballot-access',
       icon: MapPin,
     },
     {
       num: '03',
+      badge: 'LIVE FEC DATA',
+      badgeClass: 'bg-emerald-50 text-emerald-800 border-emerald-300',
+      title: '2026 FEC Party Registry',
+      desc: `Search all ${s.totalCommittees} active federal party committees, pull live filed PDFs, compare cycle financials, and download CSV/JSON.`,
+      href: '/registry',
+      icon: Landmark,
+    },
+    {
+      num: '04',
+      badge: 'BENCHMARKING',
+      badgeClass: 'bg-blue-50 text-blue-800 border-blue-300',
+      title: 'Compare Committees Side-by-Side',
+      desc: 'Benchmark any 2 to 4 active 2026 FEC party committees across receipts, cash reserves, debts, transfers, and coordinated spending.',
+      href: '/compare',
+      icon: BarChart3,
+    },
+    {
+      num: '05',
+      badge: '56 HUBS',
+      badgeClass: 'bg-slate-100 text-slate-800 border-slate-300',
+      title: 'State Disclosure & Election Hubs',
+      desc: 'Every U.S. state, DC, and territory mapped to its official FEC Directory campaign finance office, EAC portal, and local federal committees.',
+      href: '/states',
+      icon: Building2,
+    },
+    {
+      num: '06',
       badge: '2025–2026 LAW',
       badgeClass: 'bg-slate-100 text-slate-800 border-slate-300',
       title: 'Contribution Limit Screener',
-      desc: 'Check statutory 2025–2026 FEC limits for individuals, PACs, national main & specialized accounts ($44,300 / $132,900), state/local ($10,000), and prohibited sources.',
+      desc: 'Verify 2025–2026 FEC caps ($44,300 national, $132,900 specialized, $10,000 state/local), $100 cash limits, and prohibited sources.',
       href: '/tools/contribution-limits',
       icon: Scale,
     },
     {
-      num: '04',
+      num: '07',
       badge: 'OFFICIAL PREP',
       badgeClass: 'bg-amber-50 text-amber-900 border-amber-300',
       title: 'FEC Form 1 & IRS 527 Planner',
-      desc: 'Determine federal committee triggers ($1,000 / $5,000), IRS Form 8871 exemption logic, and generate a validated Form 1 prep packet ready for FECFile+ handoff.',
+      desc: 'Check $1k/$5k federal triggers, IRC § 527(i)(6) Form 8871 exemption rules, and export a validated Form 1 packet for FECFile+ handoff.',
       href: '/tools/form-1-prep',
       icon: FileCheck2,
     },
     {
-      num: '05',
+      num: '08',
+      badge: 'WEEK 1 TREASURY',
+      badgeClass: 'bg-amber-50 text-amber-900 border-amber-300',
+      title: 'Banking Resolution & EIN Kit',
+      desc: 'Generate a printable organizational banking resolution & officer incumbency certificate plus the IRS Form SS-4 Section 527 cheat sheet.',
+      href: '/tools/banking-resolution',
+      icon: Landmark,
+    },
+    {
+      num: '09',
+      badge: '11 CFR 110.11',
+      badgeClass: 'bg-slate-100 text-slate-800 border-slate-300',
+      title: 'Disclaimers & Donor Compliance',
+      desc: 'Build boxed Paid-For-By notices, IRC § 6113 non-deductibility copy, Best-Efforts text, and 5-point donor screening checkboxes.',
+      href: '/tools/disclaimers',
+      icon: FileWarning,
+    },
+    {
+      num: '10',
+      badge: 'FINANCIAL MATH',
+      badgeClass: 'bg-slate-100 text-slate-800 border-slate-300',
+      title: 'Launch Budget & Donor Pyramid',
+      desc: 'Editable launch budget & fundraising model with live $1,000 FEC, $25,000 IRS 527, and $50,000 mandatory e-filing trigger alerts.',
+      href: '/tools/launch-budget',
+      icon: Wallet,
+    },
+    {
+      num: '11',
       badge: 'FIELD MATH',
       badgeClass: 'bg-slate-100 text-slate-800 border-slate-300',
       title: 'Ballot Access Petition Planner',
-      desc: 'Model gross signature targets with real invalidation buffers, daily/weekly burn rates, circulator shift staffing, and cost-per-signature budgets with CSV export.',
+      desc: 'Model gross signature buffers, weekly pacing targets, volunteer shift staffing, and downloadable CSV milestone schedules.',
       href: '/tools/petition-calculator',
       icon: Calculator,
     },
     {
-      num: '06',
-      badge: 'ORGANIZER DRAFT',
-      badgeClass: 'bg-amber-50 text-amber-900 border-amber-300',
-      title: 'Bylaws & Charter Builder',
-      desc: 'Generate structured draft party bylaws covering officer duties, dual-signature treasury controls, nomination rules, and conflict-of-interest standards for counsel review.',
-      href: '/tools/bylaws-builder',
-      icon: FileText,
-    },
-    {
-      num: '07',
-      badge: 'LOCAL-FIRST',
+      num: '12',
+      badge: '9-TAB OS',
       badgeClass: 'bg-blue-50 text-blue-800 border-blue-300',
-      title: 'Private 7-Tab Party Workspace',
-      desc: 'Link verified FEC IDs, inspect live filed PDFs, maintain a local compliance ledger with $200 itemization flags, export .ics deadlines, and save portable PU-V2 receipts.',
+      title: 'Bylaws Builder & Party Workspace',
+      desc: 'Draft counsel-ready bylaws, link verified FEC IDs, export .ics deadlines, track a local compliance ledger, and save portable PU-V2 receipts.',
       href: '/workspace',
-      icon: Building2,
-    },
-    {
-      num: '08',
-      badge: 'ANTI-CAPTURE',
-      badgeClass: 'bg-slate-100 text-slate-800 border-slate-300',
-      title: 'Participating Party Network',
-      desc: 'Objective operational verification protocol with zero pay-to-list, zero ideology scores, and visible affiliations. No fabricated founding cohort.',
-      href: '/network',
-      icon: Users,
+      icon: FileText,
     },
   ];
 
@@ -221,17 +260,17 @@ export default function HomePage() {
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <Link
-                  href="/workspace"
+                  href="/start"
                   className="inline-flex items-center gap-2 bg-[#1d4ed8] hover:bg-[#1e40af] text-white px-5 py-3 text-xs font-mono font-bold uppercase tracking-[0.1em] whitespace-nowrap transition-colors"
                 >
-                  <span>Open Party Workspace</span>
+                  <span>Start a Party (10-Step Guide)</span>
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
-                  href="/registry"
+                  href="/ballot-access"
                   className="inline-flex items-center gap-2 border border-[#0b1220] bg-white hover:bg-[#0b1220] hover:text-white text-[#0b1220] px-5 py-3 text-xs font-mono font-bold uppercase tracking-[0.1em] whitespace-nowrap transition-colors"
                 >
-                  <span>Explore All {s.totalCommittees} Committees</span>
+                  <span>50-State Ballot Access Rules</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </Link>
               </div>

@@ -20,6 +20,7 @@ import {
   Loader2,
   LogOut,
   Plus,
+  Rocket,
   Search,
   Settings,
   ShieldCheck,
@@ -42,15 +43,24 @@ import {
 import {
   formatDate,
   formatExactUsd,
-  formatUsd,
   getJurisdictionByCode,
   jurisdictionDataset,
 } from '@/lib/fec-data';
 import { FEC_REPORTING_DEADLINES, OFFICIAL_SOURCES } from '@/data/fec-rules';
+import { getBallotAccessRule, PATHWAY_META } from '@/data/ballot-access-51';
 import { Form1PrepClient } from './Form1PrepClient';
 import { PetitionPlannerWidget } from './PetitionPlannerWidget';
 
-type TabKey = 'record' | 'calendar' | 'ledger' | 'form1' | 'petitions' | 'handoffs' | 'settings';
+type TabKey =
+  | 'launch'
+  | 'record'
+  | 'calendar'
+  | 'ledger'
+  | 'form1'
+  | 'docs'
+  | 'petitions'
+  | 'handoffs'
+  | 'settings';
 
 interface SearchResultItem {
   committeeId: string;
@@ -94,7 +104,7 @@ export function PartyWorkspaceClient() {
   const searchParams = useSearchParams();
   const [ws, setWs] = useState<PartyWorkspace | null>(null);
   const [hydrated, setHydrated] = useState(false);
-  const [tab, setTab] = useState<TabKey>('record');
+  const [tab, setTab] = useState<TabKey>('launch');
 
   // Creation form state
   const [partyName, setPartyName] = useState('');
@@ -671,17 +681,44 @@ export function PartyWorkspaceClient() {
   // ACTIVE WORKSPACE VIEW
   const jurisdictionObj =
     ws.jurisdiction && ws.jurisdiction !== 'US' ? getJurisdictionByCode(ws.jurisdiction) : undefined;
+  const ballotRule =
+    ws.jurisdiction && ws.jurisdiction !== 'US' ? getBallotAccessRule(ws.jurisdiction) : undefined;
   const portableReceipt = encodePortableReceipt(ws);
 
   const navTabs: Array<{ key: TabKey; label: string; icon: React.ComponentType<{ className?: string }> }> = [
+    { key: 'launch', label: 'Launch Checklist', icon: Rocket },
     { key: 'record', label: 'FEC Record Desk', icon: Landmark },
     { key: 'calendar', label: 'Deadlines (.ics)', icon: Calendar },
     { key: 'ledger', label: 'Local Ledger', icon: Wallet },
     { key: 'form1', label: 'Form 1 & 527', icon: FileCheck2 },
+    { key: 'docs', label: 'Governance & Docs', icon: FileText },
     { key: 'petitions', label: 'Petitions', icon: Calculator },
     { key: 'handoffs', label: 'Authority Handoffs', icon: Building2 },
     { key: 'settings', label: 'Identity & Receipt', icon: Settings },
   ];
+
+  const checklistItems = [
+    { id: 'name', label: 'Verify party name distinctiveness & check FEC records / word-count limits', href: '/registry' },
+    { id: 'officers', label: 'Recruit independent Chair, Treasurer, Assistant Treasurer, and Secretary', href: '/tools/bylaws-builder' },
+    { id: 'bylaws', label: 'Adopt founding bylaws & conflict-of-interest policy (counsel reviewed)', href: '/tools/bylaws-builder' },
+    { id: 'ein', label: 'Obtain free IRS Employer Identification Number (EIN — Section 527 Political Org)', href: '/tools/banking-resolution' },
+    { id: 'bank', label: 'Pass Banking Resolution & open segregated committee checking account(s)', href: '/tools/banking-resolution' },
+    { id: 'filing', label: 'File FEC Form 1 (within 10 days of trigger) and/or State Committee Registration', href: '/tools/form-1-prep' },
+    { id: 'security', label: 'Enable domain registrar lock, SPF/DMARC email, and hardware MFA (CISA)', href: '/sources' },
+    { id: 'disclaimers', label: 'Publish 11 CFR 110.11 Paid-For-By disclaimers & 5-point donor attestation', href: '/tools/disclaimers' },
+    { id: 'budget', label: 'Finalize Year-1 launch budget & statutory donor-pyramid plan', href: '/tools/launch-budget' },
+    { id: 'ballot', label: 'Launch jurisdiction ballot-access / voter-registration drive & verify official FEC ID', href: '/ballot-access' },
+  ];
+  const checklistState = ws.launchChecklist || {};
+  const checklistDoneCount = checklistItems.filter((i) => checklistState[i.id]).length;
+
+  function toggleChecklist(id: string) {
+    if (!ws) return;
+    updateWs({
+      ...ws,
+      launchChecklist: { ...(ws.launchChecklist || {}), [id]: !checklistState[id] },
+    });
+  }
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 grid grid-cols-1 lg:grid-cols-12 gap-6">
@@ -765,6 +802,97 @@ export function PartyWorkspaceClient() {
 
       {/* Main Workspace Stage */}
       <section className="lg:col-span-9 space-y-6">
+        {/* TAB 0: LAUNCH CHECKLIST */}
+        {tab === 'launch' && (
+          <div className="space-y-6">
+            <div className="border border-[#0b1220] bg-[#0b1220] text-white p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <p className="eyebrow text-emerald-300">FOUNDER READINESS TRACKER · LOCAL PREP ONLY</p>
+                <h2 className="text-2xl font-black mt-1">
+                  {ws.partyName} — Launch Progress ({checklistDoneCount}/{checklistItems.length})
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-300 mt-1">
+                  Check off preparation steps locally as you complete them. Government filing status
+                  is verified strictly through the FEC Record Desk — never by a checkbox.
+                </p>
+              </div>
+              <Link
+                href={`/start${ws.jurisdiction !== 'US' ? `?state=${ws.jurisdiction}` : ''}`}
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#1d4ed8] hover:bg-[#2563eb] text-white text-xs font-mono font-bold uppercase shrink-0"
+              >
+                <span>Open Full Wizard</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+
+            {ballotRule && jurisdictionObj && (
+              <div className="border-2 border-[#1d4ed8] bg-white p-5 space-y-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex items-center gap-2">
+                    <span className="eyebrow text-[#1d4ed8]">
+                      {jurisdictionObj.name.toUpperCase()} QUALIFICATION PATHWAY
+                    </span>
+                    <span
+                      className={`px-2 py-0.5 text-[10px] font-mono font-bold uppercase border ${PATHWAY_META[ballotRule.pathway].badgeClass}`}
+                    >
+                      {PATHWAY_META[ballotRule.pathway].short}
+                    </span>
+                  </div>
+                  <Link
+                    href={`/states/${jurisdictionObj.slug}`}
+                    className="text-xs font-mono font-bold text-[#1d4ed8] hover:underline"
+                  >
+                    Open {jurisdictionObj.code} Hub →
+                  </Link>
+                </div>
+                <p className="text-sm font-bold text-[#0b1220]">{ballotRule.pathwayLabel}</p>
+                <p className="text-xs text-slate-700 leading-relaxed">
+                  <strong className="font-mono">{ballotRule.statute}:</strong> {ballotRule.formula}
+                </p>
+                {ballotRule.geographicDistribution && (
+                  <p className="text-xs text-amber-900 font-medium">
+                    Geographic Distribution Rule: {ballotRule.geographicDistribution}
+                  </p>
+                )}
+              </div>
+            )}
+
+            <div className="border border-[#0b1220] bg-white divide-y divide-slate-200">
+              {checklistItems.map((item, idx) => {
+                const done = Boolean(checklistState[item.id]);
+                return (
+                  <div
+                    key={item.id}
+                    className={`px-5 py-3.5 flex items-center justify-between gap-4 ${
+                      done ? 'bg-emerald-50/40' : ''
+                    }`}
+                  >
+                    <label className="flex items-center gap-3 cursor-pointer flex-1">
+                      <input
+                        type="checkbox"
+                        checked={done}
+                        onChange={() => toggleChecklist(item.id)}
+                      />
+                      <span className="font-mono text-xs text-slate-400">
+                        {String(idx + 1).padStart(2, '0')}
+                      </span>
+                      <span className={`text-sm ${done ? 'line-through text-slate-500' : 'text-[#0b1220] font-medium'}`}>
+                        {item.label}
+                      </span>
+                    </label>
+                    <Link
+                      href={item.href}
+                      className="text-xs font-mono font-bold text-[#1d4ed8] hover:underline shrink-0"
+                    >
+                      Open Tool →
+                    </Link>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+
         {/* TAB 1: OFFICIAL FEC RECORD DESK */}
         {tab === 'record' && (
           <div className="space-y-6">
@@ -1165,10 +1293,68 @@ export function PartyWorkspaceClient() {
         {/* TAB 4: FORM 1 & IRS 527 */}
         {tab === 'form1' && <Form1PrepClient />}
 
+        {/* TAB 5B: GOVERNANCE & COMPLIANCE DOCUMENTS HUB */}
+        {tab === 'docs' && (
+          <div className="space-y-6">
+            <div className="border border-[#0b1220] bg-[#0b1220] text-white p-6">
+              <p className="eyebrow text-amber-300">ORGANIZER DRAFTS · COUNSEL-READY PACKETS</p>
+              <h2 className="text-2xl font-black mt-1">Governance, Banking &amp; Compliance Templates</h2>
+              <p className="text-xs sm:text-sm text-slate-300 mt-1">
+                Generate printable drafts and ready-to-paste legal notices locally in your browser.
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+              {[
+                {
+                  eyebrow: 'GOVERNANCE',
+                  title: 'Party Bylaws & Founding Charter',
+                  desc: 'Officer separation, treasurer controls, quorum rules, dual-signature policy, CISA security, and nomination procedures.',
+                  href: '/tools/bylaws-builder',
+                },
+                {
+                  eyebrow: 'TREASURY & BANKING',
+                  title: 'Committee Banking Resolution & EIN Kit',
+                  desc: 'Printable officer incumbency certificate, segregated federal/state account authorization, and IRS Form SS-4 cheat sheet.',
+                  href: '/tools/banking-resolution',
+                },
+                {
+                  eyebrow: '11 CFR 110.11 & IRC § 6113',
+                  title: 'Paid-For-By Disclaimers & Donor Attestations',
+                  desc: 'Boxed web/print/email disclaimers, tax non-deductibility notice, Best-Efforts statement, and 5-point donor screening checkboxes.',
+                  href: '/tools/disclaimers',
+                },
+                {
+                  eyebrow: 'FINANCIAL PLANNING',
+                  title: 'Launch Budget & Donor Pyramid Modeler',
+                  desc: 'Editable infrastructure, legal, and petition budget with automatic $1k/$25k/$50k federal compliance trigger alerts.',
+                  href: '/tools/launch-budget',
+                },
+              ].map((card) => (
+                <Link
+                  key={card.href}
+                  href={card.href}
+                  className="border border-[#0b1220] bg-white hover:bg-slate-50 p-5 flex flex-col justify-between gap-4 transition-colors"
+                >
+                  <div>
+                    <span className="eyebrow text-[#1d4ed8]">{card.eyebrow}</span>
+                    <h3 className="text-base font-bold text-[#0b1220] mt-1">{card.title}</h3>
+                    <p className="text-xs text-slate-600 mt-1.5 leading-relaxed">{card.desc}</p>
+                  </div>
+                  <span className="inline-flex items-center gap-1 text-xs font-mono font-bold text-[#0b1220] uppercase">
+                    <span>Open Builder</span>
+                    <ArrowUpRight className="w-3.5 h-3.5" />
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        )}
+
         {/* TAB 5: PETITION PLANNER */}
         {tab === 'petitions' && (
           <PetitionPlannerWidget
             defaultJurisdiction={jurisdictionObj?.name || ws.jurisdiction}
+            defaultTarget={ballotRule?.statutoryFixedThreshold ?? 10000}
           />
         )}
 

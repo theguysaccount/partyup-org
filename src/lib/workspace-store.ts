@@ -81,6 +81,7 @@ export interface PartyWorkspace {
   form1Draft: Form1Draft;
   ledger: LedgerEntry[];
   petitionPlan: PetitionPlan;
+  launchChecklist?: Record<string, boolean>;
 }
 
 export const WORKSPACE_STORAGE_KEY = 'partyup-v2-workspace';
@@ -156,6 +157,7 @@ export function createEmptyWorkspace(init: {
       hoursPerShift: 4,
       paidCostPerSignature: 0,
     },
+    launchChecklist: {},
   };
 }
 

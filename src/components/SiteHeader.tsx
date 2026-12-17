@@ -7,12 +7,12 @@ import { useState } from 'react';
 import { SpectrumBar } from './SpectrumBar';
 
 const NAV_LINKS = [
+  { href: '/start', label: 'Start a Party' },
+  { href: '/ballot-access', label: '50-State Rules' },
   { href: '/registry', label: 'FEC Registry' },
-  { href: '/states', label: '56 States' },
+  { href: '/compare', label: 'Compare' },
   { href: '/tools/contribution-limits', label: 'Limits' },
-  { href: '/tools/form-1-prep', label: 'Form 1 & 527' },
-  { href: '/tools/petition-calculator', label: 'Petitions' },
-  { href: '/tools/bylaws-builder', label: 'Bylaws' },
+  { href: '/tools/form-1-prep', label: 'Form 1' },
   { href: '/sources', label: 'Sources' },
 ];
 
@@ -103,11 +103,39 @@ export function SiteHeader() {
             );
           })}
           <Link
-            href="/network"
+            href="/states"
             onClick={() => setOpen(false)}
             className="px-3 py-2.5 text-xs font-mono uppercase tracking-[0.08em] border border-white/10 text-slate-300 hover:text-white"
           >
-            Party Network
+            56 Jurisdictions
+          </Link>
+          <Link
+            href="/tools/banking-resolution"
+            onClick={() => setOpen(false)}
+            className="px-3 py-2.5 text-xs font-mono uppercase tracking-[0.08em] border border-white/10 text-slate-300 hover:text-white"
+          >
+            Banking &amp; EIN
+          </Link>
+          <Link
+            href="/tools/disclaimers"
+            onClick={() => setOpen(false)}
+            className="px-3 py-2.5 text-xs font-mono uppercase tracking-[0.08em] border border-white/10 text-slate-300 hover:text-white"
+          >
+            Disclaimers
+          </Link>
+          <Link
+            href="/tools/launch-budget"
+            onClick={() => setOpen(false)}
+            className="px-3 py-2.5 text-xs font-mono uppercase tracking-[0.08em] border border-white/10 text-slate-300 hover:text-white"
+          >
+            Launch Budget
+          </Link>
+          <Link
+            href="/tools/bylaws-builder"
+            onClick={() => setOpen(false)}
+            className="px-3 py-2.5 text-xs font-mono uppercase tracking-[0.08em] border border-white/10 text-slate-300 hover:text-white"
+          >
+            Bylaws Builder
           </Link>
           <Link
             href="/lead"
