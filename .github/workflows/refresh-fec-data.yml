@@ -1,0 +1,30 @@
+name: Refresh Official 2026 FEC Party Data
+
+on:
+  schedule:
+    # Nightly at 11:15 UTC (after FEC bulk nightly rebuilds)
+    - cron: '15 11 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh-fec:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Refresh 2026 FEC bulk datasets
+        run: npm run refresh-data
+      - name: Commit updated FEC snapshot if changed
+        run: |
+          if ! git diff --quiet src/data public/data; then
+            git config user.name "partyup-bot"
+            git config user.email "bot@partyup.org"
+            git add src/data public/data
+            git commit -m "chore(data): nightly FEC 2026 party committee refresh"
+            git push
+          fi

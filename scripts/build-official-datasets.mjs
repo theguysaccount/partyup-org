@@ -464,68 +464,101 @@ fs.writeFileSync(path.join(PUBLIC_DATA_DIR, 'fec-party-committees-2026.csv'), cs
 // Compile 56-jurisdiction official election & campaign finance authorities dataset
 const scfRegistryPath = '/Users/jack/.gemini/antigravity/scratch/election-org-public-record/data/state-campaign-finance-registry.json';
 const voterLinksPath = '/Users/jack/.gemini/antigravity/scratch/election-org-public-record/data/voter-service-links.json';
+const existingJurisdictionsPath = path.join(DATA_DIR, 'jurisdictions.json');
 
-const scfRegistry = JSON.parse(fs.readFileSync(scfRegistryPath, 'utf8'));
-const voterLinks = JSON.parse(fs.readFileSync(voterLinksPath, 'utf8'));
+let jurisdictions;
+let jurisdictionMetaSources;
+let boundaryNote =
+  'State party recognition, petition signature formulas, filing windows, and state committee reporting rules are governed by state statute and change after general elections. Verify active thresholds directly with the official jurisdiction authority before printing petitions or accepting state-account contributions.';
 
-const TERRITORY_CODES = new Set(['AS', 'GU', 'MP', 'PR', 'VI']);
+if (fs.existsSync(scfRegistryPath) && fs.existsSync(voterLinksPath)) {
+  const scfRegistry = JSON.parse(fs.readFileSync(scfRegistryPath, 'utf8'));
+  const voterLinks = JSON.parse(fs.readFileSync(voterLinksPath, 'utf8'));
+  const TERRITORY_CODES = new Set(['AS', 'GU', 'MP', 'PR', 'VI']);
 
-const jurisdictions = scfRegistry.records.map((rec) => {
-  const code = rec.state_code;
-  const v = voterLinks.states?.[code] || null;
-  const fecStats = byStateMap.get(code) || {
-    state: code,
-    committees: 0,
-    qualified: 0,
-    nonMajorCommittees: 0,
-    totalReceipts: 0,
-    cashOnHand: 0,
-  };
-  return {
-    code,
-    slug: code.toLowerCase(),
-    name: rec.state,
-    kind: code === 'DC' ? 'district' : TERRITORY_CODES.has(code) ? 'territory' : 'state',
-    fecDirectoryPage: rec.directory_page_start || null,
-    disclosureAgencies: (rec.responsible_agencies || []).map((a) => ({
-      name: a.name,
-      url: a.url,
-      responsibilities: a.responsibilities || [],
-    })),
-    eacPortalUrl: v?.source || 'https://www.eac.gov/voters/register-and-vote-in-your-state',
-    electionLinks: {
-      localOfficials: v?.links?.local?.url || null,
-      voterRegistration: v?.links?.enroll?.url || null,
-      registrationLookup: v?.links?.registration?.url || null,
+  jurisdictions = scfRegistry.records.map((rec) => {
+    const code = rec.state_code;
+    const v = voterLinks.states?.[code] || null;
+    const fecStats = byStateMap.get(code) || {
+      state: code,
+      committees: 0,
+      qualified: 0,
+      nonMajorCommittees: 0,
+      totalReceipts: 0,
+      cashOnHand: 0,
+    };
+    return {
+      code,
+      slug: code.toLowerCase(),
+      name: rec.state,
+      kind: code === 'DC' ? 'district' : TERRITORY_CODES.has(code) ? 'territory' : 'state',
+      fecDirectoryPage: rec.directory_page_start || null,
+      disclosureAgencies: (rec.responsible_agencies || []).map((a) => ({
+        name: a.name,
+        url: a.url,
+        responsibilities: a.responsibilities || [],
+      })),
+      eacPortalUrl: v?.source || 'https://www.eac.gov/voters/register-and-vote-in-your-state',
+      electionLinks: {
+        localOfficials: v?.links?.local?.url || null,
+        voterRegistration: v?.links?.enroll?.url || null,
+        registrationLookup: v?.links?.registration?.url || null,
+      },
+      fec2026: {
+        committeeCount: fecStats.committees,
+        qualifiedCount: fecStats.qualified,
+        nonMajorCount: fecStats.nonMajorCommittees,
+        totalReceipts: round2(fecStats.totalReceipts),
+        totalCashOnHand: round2(fecStats.cashOnHand),
+      },
+    };
+  });
+
+  jurisdictionMetaSources = [
+    {
+      name: 'FEC Combined Federal/State Disclosure and Election Directory (July 2025 revision)',
+      url: 'https://www.fec.gov/resources/cms-content/documents/cfsded.pdf',
+      verifiedAt: scfRegistry.metadata?.verified_at || '2026-12-12',
     },
-    fec2026: {
-      committeeCount: fecStats.committees,
-      qualifiedCount: fecStats.qualified,
-      nonMajorCount: fecStats.nonMajorCommittees,
-      totalReceipts: round2(fecStats.totalReceipts),
-      totalCashOnHand: round2(fecStats.cashOnHand),
+    {
+      name: 'U.S. Election Assistance Commission (EAC) State Election Directory',
+      url: 'https://www.eac.gov/voters/register-and-vote-in-your-state',
+      verifiedAt: voterLinks.checked || '2026-12-14',
     },
-  };
-});
+  ];
+} else if (fs.existsSync(existingJurisdictionsPath)) {
+  const existing = JSON.parse(fs.readFileSync(existingJurisdictionsPath, 'utf8'));
+  jurisdictionMetaSources = existing.metadata.sources;
+  boundaryNote = existing.metadata.boundaryNote || boundaryNote;
+  jurisdictions = existing.jurisdictions.map((j) => {
+    const fecStats = byStateMap.get(j.code) || {
+      committees: 0,
+      qualified: 0,
+      nonMajorCommittees: 0,
+      totalReceipts: 0,
+      cashOnHand: 0,
+    };
+    return {
+      ...j,
+      fec2026: {
+        committeeCount: fecStats.committees,
+        qualifiedCount: fecStats.qualified,
+        nonMajorCount: fecStats.nonMajorCommittees,
+        totalReceipts: round2(fecStats.totalReceipts),
+        totalCashOnHand: round2(fecStats.cashOnHand),
+      },
+    };
+  });
+} else {
+  throw new Error('Missing jurisdiction source data.');
+}
 
 const jurisdictionDataset = {
   metadata: {
     generatedAt,
     jurisdictionCount: jurisdictions.length,
-    sources: [
-      {
-        name: 'FEC Combined Federal/State Disclosure and Election Directory (July 2025 revision)',
-        url: 'https://www.fec.gov/resources/cms-content/documents/cfsded.pdf',
-        verifiedAt: scfRegistry.metadata?.verified_at || '2026-12-12',
-      },
-      {
-        name: 'U.S. Election Assistance Commission (EAC) State Election Directory',
-        url: 'https://www.eac.gov/voters/register-and-vote-in-your-state',
-        verifiedAt: voterLinks.checked || '2026-12-14',
-      },
-    ],
-    boundaryNote:
-      'State party recognition, petition signature formulas, filing windows, and state committee reporting rules are governed by state statute and change after general elections. Verify active thresholds directly with the official jurisdiction authority before printing petitions or accepting state-account contributions.',
+    sources: jurisdictionMetaSources,
+    boundaryNote,
   },
   jurisdictions,
 };
