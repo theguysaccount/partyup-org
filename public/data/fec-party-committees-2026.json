@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-17T17:14:12.303Z",
+    "generatedAt": "2026-12-18T16:47:56.359Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Thu, 17 Dec 2026 06:40:07 GMT",
+        "lastModified": "Fri, 18 Dec 2026 06:42:07 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Thu, 17 Dec 2026 06:39:58 GMT",
+        "lastModified": "Fri, 18 Dec 2026 06:41:59 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -26,8 +26,8 @@
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2624919601.26,
-    "totalIndividualContributions": 1062312675.87,
+    "totalReceipts": 2624924601.26,
+    "totalIndividualContributions": 1062307675.87,
     "totalDisbursements": 2374275019.84,
     "totalCashOnHand": 191733572.22,
     "totalDebtsOwed": 100049136.08,
@@ -38,7 +38,7 @@
         "committees": 235,
         "qualified": 105,
         "nonqualified": 130,
-        "totalReceipts": 1275485005.86,
+        "totalReceipts": 1275490005.86,
         "totalDisbursements": 1293679766.61,
         "cashOnHand": 95044218.54,
         "debtsOwed": 66673061.53
@@ -84,7 +84,7 @@
       ],
       "committees": 234,
       "qualified": 104,
-      "totalReceipts": 1275420750.19,
+      "totalReceipts": 1275425750.19,
       "totalDisbursements": 1293609766.61,
       "cashOnHand": 95037160.25
     },
@@ -1096,10 +1096,10 @@
       "connectedOrg": "DEMOCRATIC NATIONAL COMMITTEE STATE PARTY VICTORY FUND",
       "fecUrl": "https://www.fec.gov/data/committee/C00005561/",
       "financials": {
-        "totalReceipts": 16576505.12,
+        "totalReceipts": 16581505.12,
         "transfersFromAffiliates": 4495108.09,
-        "individualContributions": 4300427.39,
-        "otherCommitteeContributions": 2935261.5,
+        "individualContributions": 4295427.39,
+        "otherCommitteeContributions": 2945261.5,
         "totalDisbursements": 16127151.04,
         "transfersToAffiliates": 328875,
         "cashBeginning": 265921.01,
