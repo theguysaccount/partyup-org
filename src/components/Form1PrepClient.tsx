@@ -10,7 +10,7 @@ import {
   Printer,
   ShieldAlert,
 } from 'lucide-react';
-import { jurisdictionDataset } from '@/lib/fec-data';
+import { jurisdictionDataset } from '@/lib/jurisdictions';
 
 export function Form1PrepClient() {
   // Decision tree state

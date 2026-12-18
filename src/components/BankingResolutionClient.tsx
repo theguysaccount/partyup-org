@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import { ArrowUpRight, Copy, Download, Landmark, Printer, ShieldAlert } from 'lucide-react';
-import { jurisdictionDataset } from '@/lib/fec-data';
+import { jurisdictionDataset } from '@/lib/jurisdictions';
 
 export function BankingResolutionClient() {
   const [committeeName, setCommitteeName] = useState('Civic Renewal Party Committee');

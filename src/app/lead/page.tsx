@@ -8,7 +8,7 @@ export const revalidate = false;
 export const metadata: Metadata = {
   title: 'Lead & Steward PARTYUP.ORG — Civic Infrastructure Ownership',
   description:
-    'Step in as the dedicated engineering or civic-operations leader for PARTYUP.ORG — live domain, 2026 FEC party registry, 56-jurisdiction authority network, and nonpartisan public tooling.',
+    'Step in as the builder-steward for PARTYUP.ORG — live 2026 FEC party registry, 56-jurisdiction authority network, and nonpartisan public tooling.',
   alternates: {
     canonical: 'https://partyup.org/lead',
   },
@@ -25,16 +25,16 @@ export default function LeadPage() {
             <span className="font-editorial italic font-semibold text-blue-400">PARTYUP.ORG</span>
           </h1>
           <p className="text-base text-slate-300 max-w-2xl leading-relaxed">
-            American political party infrastructure has a 240-to-1 resource gap between incumbent
-            duopoly committees and emerging civic movements. PartyUp.org is live public
-            infrastructure built to close the compliance, filing, and operational gap — and it is
-            open for a dedicated builder-steward to own and scale.
+            PartyUp.org is live civic infrastructure closing the 240-to-1 compliance and filing gap
+            for emerging U.S. political movements—open for a dedicated builder-steward to own and scale.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <a
               href="https://rsio.org/vision#join"
               target="_blank"
               rel="noreferrer"
+              data-vital-event="operator_applied"
+              data-vital-path="/lead"
               className="inline-flex items-center gap-2 bg-[#1d4ed8] hover:bg-[#2563eb] text-white px-5 py-3.5 text-xs font-mono font-bold uppercase tracking-[0.1em]"
             >
               <span>Apply to Lead via RSIO</span>
@@ -44,6 +44,8 @@ export default function LeadPage() {
               href="https://persist.org/apply-to-cofoundathon"
               target="_blank"
               rel="noreferrer"
+              data-vital-event="operator_applied"
+              data-vital-path="/lead"
               className="inline-flex items-center gap-2 border border-white/30 hover:bg-white/10 text-white px-5 py-3.5 text-xs font-mono font-bold uppercase tracking-[0.1em]"
             >
               <span>Apply via Persist Cofoundathon</span>

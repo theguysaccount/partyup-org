@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { ArrowUpRight, BadgeCheck, CheckCircle2, FileText, Loader2, RefreshCw, ShieldCheck } from 'lucide-react';
-import { formatDate } from '@/lib/fec-data';
+import { formatDate } from '@/lib/format';
 import {
   createEmptyWorkspace,
   loadWorkspace,

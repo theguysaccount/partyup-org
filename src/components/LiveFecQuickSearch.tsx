@@ -1,10 +1,11 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useRef, useCallback } from 'react';
 import Link from 'next/link';
 import { ArrowRight, ArrowUpRight, Landmark, Loader2, Search } from 'lucide-react';
 import type { PartyCommittee } from '@/lib/fec-data';
-import { formatUsd } from '@/lib/fec-data';
+import { formatUsd } from '@/lib/format';
+import { trackVital } from '@/lib/telemetry';
 
 interface QuickItem {
   committeeId: string;
@@ -15,6 +16,42 @@ interface QuickItem {
   state: string | null;
   totalReceipts: number;
   cashOnHand: number;
+}
+
+let cachedFullCommittees: QuickItem[] | null = null;
+let inflightFullFetch: Promise<QuickItem[]> | null = null;
+
+async function loadFullCommittees(): Promise<QuickItem[]> {
+  if (cachedFullCommittees) return cachedFullCommittees;
+  if (!inflightFullFetch) {
+    inflightFullFetch = fetch('/data/fec-party-committees-2026.json', {
+      headers: { Accept: 'application/json' },
+    })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        const list = Array.isArray(json?.committees) ? json.committees : [];
+        const compact: QuickItem[] = list.map((c: Record<string, unknown>) => {
+          const fin = (c.financials as Record<string, unknown>) || {};
+          return {
+            committeeId: String(c.committeeId || ''),
+            name: String(c.name || ''),
+            committeeType: String(c.committeeType || ''),
+            committeeTypeFull: String(c.committeeTypeFull || ''),
+            partyName: String(c.partyName || ''),
+            state: typeof c.state === 'string' ? c.state : null,
+            totalReceipts: Number(fin.totalReceipts || 0),
+            cashOnHand: Number(fin.cashOnHand || 0),
+          };
+        });
+        if (compact.length > 0) cachedFullCommittees = compact;
+        return compact;
+      })
+      .catch(() => [])
+      .finally(() => {
+        inflightFullFetch = null;
+      });
+  }
+  return inflightFullFetch;
 }
 
 interface LiveResult {
@@ -30,18 +67,32 @@ interface LiveResult {
 
 export function LiveFecQuickSearch({
   committees,
+  totalCount,
 }: {
   committees: QuickItem[];
+  totalCount?: number;
 }) {
   const [query, setQuery] = useState('');
+  const [allCommittees, setAllCommittees] = useState<QuickItem[]>(() => cachedFullCommittees || committees);
   const [liveLoading, setLiveLoading] = useState(false);
   const [liveError, setLiveError] = useState('');
   const [liveResults, setLiveResults] = useState<LiveResult[] | null>(null);
+  const hydratedRef = useRef(Boolean(cachedFullCommittees));
+  const trackedRef = useRef(false);
+
+  const ensureFullIndex = useCallback(() => {
+    if (hydratedRef.current) return;
+    hydratedRef.current = true;
+    void loadFullCommittees().then((full) => {
+      if (full.length > 0) setAllCommittees(full);
+    });
+  }, []);
 
   const localMatches = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (q.length < 2) return [];
-    return committees
+    const pool = allCommittees.length >= committees.length ? allCommittees : committees;
+    return pool
       .filter(
         (c) =>
           c.committeeId.toLowerCase().includes(q) ||
@@ -50,12 +101,14 @@ export function LiveFecQuickSearch({
           (c.state && c.state.toLowerCase() === q),
       )
       .slice(0, 6);
-  }, [committees, query]);
+  }, [allCommittees, committees, query]);
 
   async function runLiveSearch(e: React.FormEvent) {
     e.preventDefault();
     const q = query.trim();
     if (q.length < 2) return;
+    ensureFullIndex();
+    trackVital('tool_used', '/registry');
     setLiveLoading(true);
     setLiveError('');
     try {
@@ -90,12 +143,19 @@ export function LiveFecQuickSearch({
             id="hero-fec-search"
             type="search"
             value={query}
+            onFocus={ensureFullIndex}
             onChange={(e) => {
-              setQuery(e.target.value);
+              ensureFullIndex();
+              const val = e.target.value;
+              setQuery(val);
+              if (val.trim().length >= 2 && !trackedRef.current) {
+                trackedRef.current = true;
+                trackVital('tool_used', '/registry');
+              }
               if (liveResults) setLiveResults(null);
               if (liveError) setLiveError('');
             }}
-            placeholder="Search any U.S. party committee or FEC ID (e.g. C00255695, Libertarian, TX)…"
+            placeholder={`Search ${totalCount || committees.length} U.S. party committees or FEC ID (e.g. C00255695, Libertarian, TX)…`}
             className="w-full pl-10 pr-4 py-3.5 text-sm text-[#0b1220] placeholder:text-slate-500 bg-white focus:outline-none"
           />
         </div>
@@ -125,6 +185,8 @@ export function LiveFecQuickSearch({
             key={ex}
             type="button"
             onClick={() => {
+              ensureFullIndex();
+              trackVital('tool_used', '/registry');
               setQuery(ex);
               setLiveResults(null);
               setLiveError('');

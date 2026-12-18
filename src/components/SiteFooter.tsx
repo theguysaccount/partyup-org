@@ -56,7 +56,7 @@ export function SiteFooter() {
         <div className="md:col-span-2 space-y-2.5">
           <h2 className="eyebrow text-white">Stewardship & Machine Access</h2>
           <ul className="space-y-2 text-sm">
-            <li><Link href="/lead" className="hover:text-white transition-colors">Lead / Steward PartyUp</Link></li>
+            <li><Link href="/lead" data-vital-event="operator_applied" data-vital-path="/lead" className="hover:text-white transition-colors">Lead / Steward PartyUp</Link></li>
             <li><a href="/llms.txt" className="hover:text-white transition-colors font-mono text-xs">/llms.txt</a></li>
             <li><a href="/sitemap.xml" className="hover:text-white transition-colors font-mono text-xs">/sitemap.xml</a></li>
             <li><a href="/data/fec-party-committees-2026.csv" className="hover:text-white transition-colors font-mono text-xs">FEC 2026 CSV</a></li>

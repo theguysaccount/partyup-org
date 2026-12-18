@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import { Copy, Download, FileText, Printer, ShieldAlert } from 'lucide-react';
-import { jurisdictionDataset } from '@/lib/fec-data';
+import { jurisdictionDataset } from '@/lib/jurisdictions';
 
 export function BylawsBuilderClient() {
   const [partyName, setPartyName] = useState('Civic Renewal Party');

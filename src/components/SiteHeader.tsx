@@ -140,6 +140,8 @@ export function SiteHeader() {
           <Link
             href="/lead"
             onClick={() => setOpen(false)}
+            data-vital-event="operator_applied"
+            data-vital-path="/lead"
             className="px-3 py-2.5 text-xs font-mono uppercase tracking-[0.08em] border border-white/10 text-slate-300 hover:text-white"
           >
             Lead This Vision

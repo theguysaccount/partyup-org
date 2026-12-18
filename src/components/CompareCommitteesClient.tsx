@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { ArrowUpRight, BarChart3, Copy, Plus, Search, X } from 'lucide-react';
 import type { PartyCommittee } from '@/lib/fec-data';
-import { formatDate, formatExactUsd, formatUsd } from '@/lib/fec-data';
+import { formatDate, formatExactUsd, formatUsd } from '@/lib/format';
 
 const PRESETS = [
   {

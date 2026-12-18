@@ -29,16 +29,46 @@ export const revalidate = false;
 
 export const metadata: Metadata = {
   title: 'PARTYUP.ORG — Complete Political Party Infrastructure & Official FEC Registry',
-  description: `Search all ${fecDataset.summary.totalCommittees} active 2026 FEC political party committees, inspect real filed PDFs and cycle financials, compare 50-state ballot access statutes, navigate all 56 U.S. election authorities, and launch a political party with statutory Form 1, IRS 527, banking, disclaimer, and bylaws tools.`,
+  description: `Search ${fecDataset.summary.totalCommittees} active 2026 FEC party committees, compare 50-state ballot access rules, and prepare Form 1, EIN, and bylaws packets.`,
   alternates: {
     canonical: 'https://partyup.org/',
     languages: buildHreflangMap(),
   },
 };
 
+const HERO_EXAMPLE_QUERIES = ['libertarian', 'working families', 'green party', 'c00255695'];
+
 export default function HomePage() {
   const s = fecDataset.summary;
-  const quickItems = fecDataset.committees.map((c) => ({
+  // Serialize only a compact featured index (~24 committees covering every quick-try chip)
+  // in SSR HTML; LiveFecQuickSearch lazily hydrates the full 2026 bulk index on interaction.
+  const featuredSet = new Map<string, (typeof fecDataset.committees)[number]>();
+  for (const q of HERO_EXAMPLE_QUERIES) {
+    let added = 0;
+    for (const c of fecDataset.committees) {
+      if (added >= 6) break;
+      if (
+        c.committeeId.toLowerCase().includes(q) ||
+        c.name.toLowerCase().includes(q) ||
+        c.partyName.toLowerCase().includes(q)
+      ) {
+        featuredSet.set(c.committeeId, c);
+        added += 1;
+      }
+    }
+  }
+  let txAdded = 0;
+  for (const c of fecDataset.committees) {
+    if (txAdded >= 6) break;
+    if (c.state === 'TX') {
+      featuredSet.set(c.committeeId, c);
+      txAdded += 1;
+    }
+  }
+  for (const c of fecDataset.committees.slice(0, 8)) {
+    featuredSet.set(c.committeeId, c);
+  }
+  const quickItems = Array.from(featuredSet.values()).map((c) => ({
     committeeId: c.committeeId,
     name: c.name,
     committeeType: c.committeeType,
@@ -240,25 +270,26 @@ export default function HomePage() {
               </div>
 
               <h1 className="text-4xl sm:text-6xl font-black tracking-tight leading-[0.98] text-[#0b1220]">
-                COMPLETE PARTY
+                COMPLETE PARTY{' '}
                 <span className="block font-editorial italic font-semibold text-[#1d4ed8] tracking-normal mt-1">
                   INFRASTRUCTURE.
                 </span>
               </h1>
 
               <p className="text-base sm:text-lg text-slate-700 max-w-2xl leading-relaxed">
-                Start with reality: inspect all <strong>{s.totalCommittees} active 2026 FEC party committees</strong>,
+                Inspect all <strong>{s.totalCommittees} active 2026 FEC party committees</strong>,
                 pull live filed PDFs from <code className="text-xs bg-slate-100 px-1.5 py-0.5 border border-slate-200">api.open.fec.gov</code>,
-                navigate all <strong>{jurisdictionDataset.jurisdictions.length} state &amp; territorial election authorities</strong>,
-                and prepare statutory packets before continuing into the responsible government system.
+                and prepare statutory packets across all <strong>{jurisdictionDataset.jurisdictions.length} U.S. jurisdictions</strong>.
               </p>
 
               {/* Instant Live FEC Search right above the fold */}
-              <LiveFecQuickSearch committees={quickItems} />
+              <LiveFecQuickSearch committees={quickItems} totalCount={s.totalCommittees} />
 
               <div className="flex flex-wrap items-center gap-3 pt-1">
                 <Link
                   href="/start"
+                  data-vital-event="tool_used"
+                  data-vital-path="/start"
                   className="inline-flex items-center gap-2 bg-[#1d4ed8] hover:bg-[#1e40af] text-white px-5 py-3 text-xs font-mono font-bold uppercase tracking-[0.1em] whitespace-nowrap transition-colors"
                 >
                   <span>Start a Party (10-Step Guide)</span>
@@ -695,6 +726,8 @@ export default function HomePage() {
           <div className="flex flex-wrap gap-3">
             <Link
               href="/workspace"
+              data-vital-event="tool_used"
+              data-vital-path="/workspace"
               className="inline-flex items-center gap-2 bg-[#1d4ed8] hover:bg-[#1e40af] text-white px-6 py-3.5 text-xs font-mono font-bold uppercase tracking-[0.1em] transition-colors"
             >
               <span>Create or Open Workspace</span>
@@ -702,6 +735,8 @@ export default function HomePage() {
             </Link>
             <Link
               href="/lead"
+              data-vital-event="operator_applied"
+              data-vital-path="/lead"
               className="inline-flex items-center gap-2 border border-[#0b1220] hover:bg-[#0b1220] hover:text-white text-[#0b1220] px-5 py-3.5 text-xs font-mono font-bold uppercase tracking-[0.1em] transition-colors"
             >
               <span>Steward / Lead PartyUp</span>

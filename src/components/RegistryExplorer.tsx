@@ -14,7 +14,7 @@ import {
   Search,
 } from 'lucide-react';
 import type { PartyCommittee, PartyBreakdownItem } from '@/lib/fec-data';
-import { formatUsd, formatDate } from '@/lib/fec-data';
+import { formatUsd, formatDate } from '@/lib/format';
 
 interface LiveCommitteeRow {
   committeeId: string;

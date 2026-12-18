@@ -2,7 +2,7 @@
 
 import { useState, useMemo } from 'react';
 import { AlertTriangle, Download, Wallet } from 'lucide-react';
-import { formatUsd } from '@/lib/fec-data';
+import { formatUsd } from '@/lib/format';
 
 interface BudgetRow {
   id: string;

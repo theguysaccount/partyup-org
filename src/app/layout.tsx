@@ -32,7 +32,18 @@ export const metadata: Metadata = {
     default: 'PARTYUP.ORG — Complete Political Party Infrastructure & Official FEC Registry',
     template: '%s | PARTYUP.ORG',
   },
-  description: `Search all ${fecDataset.summary.totalCommittees} active 2026 FEC political party committees, inspect real filed PDFs and cycle financials, navigate all 56 U.S. election authorities, compare 50-state ballot access statutes, and prepare Form 1, IRS 527, banking, disclaimer, petition, and bylaws packets.`,
+  description: `Search ${fecDataset.summary.totalCommittees} active 2026 FEC party committees, compare 50-state ballot access rules, and prepare Form 1, EIN, and bylaws packets.`,
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
   openGraph: {
     type: 'website',
     siteName: 'PARTYUP.ORG',

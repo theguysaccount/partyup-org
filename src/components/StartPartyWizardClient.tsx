@@ -13,7 +13,7 @@ import {
   Rocket,
   ShieldCheck,
 } from 'lucide-react';
-import { jurisdictionDataset, getJurisdictionByCode } from '@/lib/fec-data';
+import { jurisdictionDataset, getJurisdictionByCode } from '@/lib/jurisdictions';
 import { getBallotAccessRule, PATHWAY_META } from '@/data/ballot-access-51';
 import { createEmptyWorkspace, saveWorkspace } from '@/lib/workspace-store';
 

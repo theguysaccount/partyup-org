@@ -4,7 +4,7 @@ import { useState, useMemo } from 'react';
 import Link from 'next/link';
 import { ArrowUpRight, MapPin, Search } from 'lucide-react';
 import type { JurisdictionRecord } from '@/lib/fec-data';
-import { formatUsd } from '@/lib/fec-data';
+import { formatUsd } from '@/lib/format';
 
 export function StatesDirectoryClient({
   jurisdictions,
