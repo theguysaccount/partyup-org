@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-19T15:55:23.021Z",
+    "generatedAt": "2026-12-20T16:10:58.357Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Sat, 19 Dec 2026 06:42:44 GMT",
+        "lastModified": "Sun, 20 Dec 2026 06:39:35 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Sat, 19 Dec 2026 06:42:35 GMT",
+        "lastModified": "Sun, 20 Dec 2026 06:39:26 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -28,8 +28,8 @@
     "distinctPartyLabels": 38,
     "totalReceipts": 2624924601.26,
     "totalIndividualContributions": 1062307675.87,
-    "totalDisbursements": 2374275019.84,
-    "totalCashOnHand": 191733572.22,
+    "totalDisbursements": 2374275042.84,
+    "totalCashOnHand": 191733763.22,
     "totalDebtsOwed": 100049136.08,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
@@ -39,8 +39,8 @@
         "qualified": 105,
         "nonqualified": 130,
         "totalReceipts": 1275490005.86,
-        "totalDisbursements": 1293679766.61,
-        "cashOnHand": 95044218.54,
+        "totalDisbursements": 1293679789.61,
+        "cashOnHand": 95044409.54,
         "debtsOwed": 66673061.53
       },
       "republican": {
@@ -85,8 +85,8 @@
       "committees": 234,
       "qualified": 104,
       "totalReceipts": 1275425750.19,
-      "totalDisbursements": 1293609766.61,
-      "cashOnHand": 95037160.25
+      "totalDisbursements": 1293609789.61,
+      "cashOnHand": 95037351.25
     },
     {
       "partyName": "Republican Party",
@@ -14456,17 +14456,17 @@
         "transfersFromAffiliates": 0,
         "individualContributions": 280.64,
         "otherCommitteeContributions": 0,
-        "totalDisbursements": 2513.14,
+        "totalDisbursements": 2536.14,
         "transfersToAffiliates": 0,
         "cashBeginning": 0,
-        "cashOnHand": -69,
+        "cashOnHand": 122,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 0,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-09-30"
+        "coverageEndDate": "2026-11-23"
       }
     },
     {
