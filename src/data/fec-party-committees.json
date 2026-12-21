@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-20T16:10:58.357Z",
+    "generatedAt": "2026-12-21T20:16:44.993Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Sun, 20 Dec 2026 06:39:35 GMT",
+        "lastModified": "Mon, 21 Dec 2026 06:42:14 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Sun, 20 Dec 2026 06:39:26 GMT",
+        "lastModified": "Mon, 21 Dec 2026 06:42:05 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -26,10 +26,10 @@
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2624924601.26,
-    "totalIndividualContributions": 1062307675.87,
-    "totalDisbursements": 2374275042.84,
-    "totalCashOnHand": 191733763.22,
+    "totalReceipts": 2624924985.5,
+    "totalIndividualContributions": 1062308060.11,
+    "totalDisbursements": 2374275925,
+    "totalCashOnHand": 191733265.3,
     "totalDebtsOwed": 100049136.08,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
@@ -58,9 +58,9 @@
         "committees": 110,
         "qualified": 10,
         "nonqualified": 100,
-        "totalReceipts": 9921280.72,
-        "totalDisbursements": 12330119.52,
-        "cashOnHand": -966245.17,
+        "totalReceipts": 9921664.96,
+        "totalDisbursements": 12331001.68,
+        "cashOnHand": -966743.09,
         "debtsOwed": 229004.38
       },
       "uncoded_or_other": {
@@ -267,9 +267,9 @@
       ],
       "committees": 4,
       "qualified": 1,
-      "totalReceipts": 7870.74,
-      "totalDisbursements": 7586.8,
-      "cashOnHand": 7772.74
+      "totalReceipts": 8254.98,
+      "totalDisbursements": 8468.96,
+      "cashOnHand": 7274.82
     },
     {
       "partyName": "Unaffiliated",
@@ -10614,7 +10614,7 @@
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-10-31"
+        "coverageEndDate": "2026-11-23"
       }
     },
     {
@@ -12940,21 +12940,21 @@
       "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00331314/",
       "financials": {
-        "totalReceipts": 7870.74,
+        "totalReceipts": 8254.98,
         "transfersFromAffiliates": 0,
-        "individualContributions": 7870.74,
+        "individualContributions": 8254.98,
         "otherCommitteeContributions": 0,
-        "totalDisbursements": 7586.8,
+        "totalDisbursements": 8468.96,
         "transfersToAffiliates": 0,
         "cashBeginning": 4566.77,
-        "cashOnHand": 4850.71,
+        "cashOnHand": 4352.79,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 0,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-09-30"
+        "coverageEndDate": "2026-11-23"
       }
     },
     {
