@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-21T20:16:44.993Z",
+    "generatedAt": "2026-12-22T17:59:11.259Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Mon, 21 Dec 2026 06:42:14 GMT",
+        "lastModified": "Tue, 22 Dec 2026 06:42:33 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Mon, 21 Dec 2026 06:42:05 GMT",
+        "lastModified": "Tue, 22 Dec 2026 06:42:24 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -26,10 +26,10 @@
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2624924985.5,
-    "totalIndividualContributions": 1062308060.11,
-    "totalDisbursements": 2374275925,
-    "totalCashOnHand": 191733265.3,
+    "totalReceipts": 2625125939.22,
+    "totalIndividualContributions": 1062336722.16,
+    "totalDisbursements": 2374520618.15,
+    "totalCashOnHand": 191689525.87,
     "totalDebtsOwed": 100049136.08,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
@@ -38,19 +38,19 @@
         "committees": 235,
         "qualified": 105,
         "nonqualified": 130,
-        "totalReceipts": 1275490005.86,
+        "totalReceipts": 1275490018.07,
         "totalDisbursements": 1293679789.61,
-        "cashOnHand": 95044409.54,
+        "cashOnHand": 95044421.75,
         "debtsOwed": 66673061.53
       },
       "republican": {
         "label": "Republican (FEC-coded REP / GOP)",
-        "committees": 232,
+        "committees": 233,
         "qualified": 114,
-        "nonqualified": 118,
-        "totalReceipts": 1091159240.48,
-        "totalDisbursements": 1067618495.42,
-        "cashOnHand": 97384931.47,
+        "nonqualified": 119,
+        "totalReceipts": 1091590413.16,
+        "totalDisbursements": 1068097948.12,
+        "cashOnHand": 97391633.46,
         "debtsOwed": 33141570.17
       },
       "named_minor_or_independent": {
@@ -65,12 +65,12 @@
       },
       "uncoded_or_other": {
         "label": "Uncoded / Other in FEC Master",
-        "committees": 53,
+        "committees": 52,
         "qualified": 5,
-        "nonqualified": 48,
-        "totalReceipts": 248354074.2,
-        "totalDisbursements": 646638.29,
-        "cashOnHand": 270667.38,
+        "nonqualified": 47,
+        "totalReceipts": 248123843.03,
+        "totalDisbursements": 411878.74,
+        "cashOnHand": 220213.75,
         "debtsOwed": 5500
       }
     }
@@ -84,9 +84,9 @@
       ],
       "committees": 234,
       "qualified": 104,
-      "totalReceipts": 1275425750.19,
+      "totalReceipts": 1275425762.4,
       "totalDisbursements": 1293609789.61,
-      "cashOnHand": 95037351.25
+      "cashOnHand": 95037363.46
     },
     {
       "partyName": "Republican Party",
@@ -95,21 +95,21 @@
         "GOP",
         "REP"
       ],
-      "committees": 232,
+      "committees": 233,
       "qualified": 114,
-      "totalReceipts": 1091159240.48,
-      "totalDisbursements": 1067618495.42,
-      "cashOnHand": 97384931.47
+      "totalReceipts": 1091590413.16,
+      "totalDisbursements": 1068097948.12,
+      "cashOnHand": 97391633.46
     },
     {
       "partyName": "Not reported by FEC",
       "bloc": "uncoded_or_other",
       "codes": [],
-      "committees": 17,
+      "committees": 16,
       "qualified": 3,
-      "totalReceipts": 248031149.61,
-      "totalDisbursements": 335354.21,
-      "cashOnHand": 164580.21
+      "totalReceipts": 247800918.44,
+      "totalDisbursements": 100594.66,
+      "cashOnHand": 114126.58
     },
     {
       "partyName": "Libertarian Party",
@@ -3438,7 +3438,7 @@
       "financials": {
         "totalReceipts": 1845589.21,
         "transfersFromAffiliates": 1025894.77,
-        "individualContributions": 339194.44,
+        "individualContributions": 338594.44,
         "otherCommitteeContributions": 179053.5,
         "totalDisbursements": 1609144.8,
         "transfersToAffiliates": 77350,
@@ -4930,6 +4930,42 @@
       }
     },
     {
+      "committeeId": "C00120055",
+      "name": "MARYLAND REPUBLICAN STATE CENTRAL COMMITTEE",
+      "treasurer": "UNCAPHER, MARK",
+      "city": "ANNAPOLIS",
+      "state": "MD",
+      "zip": "21404",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "Y",
+      "committeeTypeFull": "Party — Qualified",
+      "partyCode": "REP",
+      "partyName": "Republican Party",
+      "bloc": "republican",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": "NRSC VICTORY",
+      "fecUrl": "https://www.fec.gov/data/committee/C00120055/",
+      "financials": {
+        "totalReceipts": 742370.98,
+        "transfersFromAffiliates": 208241.33,
+        "individualContributions": 106682.49,
+        "otherCommitteeContributions": 427447.16,
+        "totalDisbursements": 823994.38,
+        "transfersToAffiliates": 99796.39,
+        "cashBeginning": 15124.75,
+        "cashOnHand": 83394.87,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 0,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": "2026-11-23"
+      }
+    },
+    {
       "committeeId": "C00167213",
       "name": "OKLAHOMA LEADERSHIP COUNCIL",
       "treasurer": "WESSON, KENDRA",
@@ -5107,42 +5143,6 @@
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 201630.36,
         "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00120055",
-      "name": "MARYLAND REPUBLICAN STATE CENTRAL COMMITTEE",
-      "treasurer": "UNCAPHER, MARK",
-      "city": "ANNAPOLIS",
-      "state": "MD",
-      "zip": "21404",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "Y",
-      "committeeTypeFull": "Party — Qualified",
-      "partyCode": "REP",
-      "partyName": "Republican Party",
-      "bloc": "republican",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": "NRSC VICTORY",
-      "fecUrl": "https://www.fec.gov/data/committee/C00120055/",
-      "financials": {
-        "totalReceipts": 541429.47,
-        "transfersFromAffiliates": 166006.75,
-        "individualContributions": 77432.49,
-        "otherCommitteeContributions": 297990.23,
-        "totalDisbursements": 579301.23,
-        "transfersToAffiliates": 99796.39,
-        "cashBeginning": 15124.75,
-        "cashOnHand": 127146.51,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 0,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-10-14"
       }
     },
     {
@@ -6200,9 +6200,9 @@
       "designation": "Unauthorized",
       "committeeType": "X",
       "committeeTypeFull": "Party — Nonqualified",
-      "partyCode": null,
-      "partyName": "Not reported by FEC",
-      "bloc": "uncoded_or_other",
+      "partyCode": "REP",
+      "partyName": "Republican Party",
+      "bloc": "republican",
       "filingFrequencyCode": "Q",
       "filingFrequency": "Quarterly filer",
       "connectedOrg": "NONE",
@@ -14236,21 +14236,21 @@
       "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00765594/",
       "financials": {
-        "totalReceipts": 3131.39,
+        "totalReceipts": 3143.6,
         "transfersFromAffiliates": 0,
-        "individualContributions": 2225.25,
+        "individualContributions": 2237.3,
         "otherCommitteeContributions": 900,
         "totalDisbursements": 4189,
         "transfersToAffiliates": 0,
         "cashBeginning": 2279.04,
-        "cashOnHand": 1221.43,
+        "cashOnHand": 1233.64,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 500,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-10-14"
+        "coverageEndDate": "2026-11-23"
       }
     },
     {
@@ -16739,7 +16739,7 @@
     },
     {
       "committeeId": "C00526707",
-      "name": "GREEN PARTY OF VIRGINIA FEDERAL PAC",
+      "name": "GREEN PARTY OF VIRGINIA FEDERAL POLITICAL ACTION COMMITTEE",
       "treasurer": "MOOKERJEE, KIRIT",
       "city": "FALLS CHURCH",
       "state": "VA",
@@ -16748,12 +16748,12 @@
       "designation": "Unauthorized",
       "committeeType": "X",
       "committeeTypeFull": "Party — Nonqualified",
-      "partyCode": "GRE",
+      "partyCode": "GRN",
       "partyName": "Green Party",
       "bloc": "named_minor_or_independent",
       "filingFrequencyCode": "Q",
       "filingFrequency": "Quarterly filer",
-      "connectedOrg": null,
+      "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00526707/",
       "financials": {
         "totalReceipts": 0,
