@@ -1,46 +1,46 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-22T17:59:11.259Z",
+    "generatedAt": "2026-12-23T17:55:08.056Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Tue, 22 Dec 2026 06:42:33 GMT",
+        "lastModified": "Wed, 23 Dec 2026 06:43:32 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Tue, 22 Dec 2026 06:42:24 GMT",
+        "lastModified": "Wed, 23 Dec 2026 06:43:23 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
     "scopeNote": "Includes every political party committee (FEC types X, Y, Z) present in the 2025-2026 FEC Committee Master joined with official 2025-2026 cycle financial summaries. Street mailing lines are intentionally excluded."
   },
   "summary": {
-    "totalCommittees": 630,
+    "totalCommittees": 631,
     "qualifiedCommittees": 234,
-    "nonqualifiedCommittees": 396,
+    "nonqualifiedCommittees": 397,
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2625125939.22,
-    "totalIndividualContributions": 1062336722.16,
-    "totalDisbursements": 2374520618.15,
-    "totalCashOnHand": 191689525.87,
+    "totalReceipts": 2625130162.2,
+    "totalIndividualContributions": 1062338995.14,
+    "totalDisbursements": 2374543581.31,
+    "totalCashOnHand": 191698909.63,
     "totalDebtsOwed": 100049136.08,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
       "democratic": {
         "label": "Democratic (FEC-coded DEM / DFL)",
-        "committees": 235,
+        "committees": 236,
         "qualified": 105,
-        "nonqualified": 130,
-        "totalReceipts": 1275490018.07,
-        "totalDisbursements": 1293679789.61,
-        "cashOnHand": 95044421.75,
+        "nonqualified": 131,
+        "totalReceipts": 1275494048.06,
+        "totalDisbursements": 1293702596.68,
+        "cashOnHand": 95053768.61,
         "debtsOwed": 66673061.53
       },
       "republican": {
@@ -48,9 +48,9 @@
         "committees": 233,
         "qualified": 114,
         "nonqualified": 119,
-        "totalReceipts": 1091590413.16,
-        "totalDisbursements": 1068097948.12,
-        "cashOnHand": 97391633.46,
+        "totalReceipts": 1091590556.15,
+        "totalDisbursements": 1068098061.57,
+        "cashOnHand": 97391663,
         "debtsOwed": 33141570.17
       },
       "named_minor_or_independent": {
@@ -68,9 +68,9 @@
         "committees": 52,
         "qualified": 5,
         "nonqualified": 47,
-        "totalReceipts": 248123843.03,
-        "totalDisbursements": 411878.74,
-        "cashOnHand": 220213.75,
+        "totalReceipts": 248123893.03,
+        "totalDisbursements": 411921.38,
+        "cashOnHand": 220221.11,
         "debtsOwed": 5500
       }
     }
@@ -82,11 +82,11 @@
       "codes": [
         "DEM"
       ],
-      "committees": 234,
+      "committees": 235,
       "qualified": 104,
-      "totalReceipts": 1275425762.4,
-      "totalDisbursements": 1293609789.61,
-      "cashOnHand": 95037363.46
+      "totalReceipts": 1275429792.39,
+      "totalDisbursements": 1293632596.68,
+      "cashOnHand": 95046710.32
     },
     {
       "partyName": "Republican Party",
@@ -97,9 +97,9 @@
       ],
       "committees": 233,
       "qualified": 114,
-      "totalReceipts": 1091590413.16,
-      "totalDisbursements": 1068097948.12,
-      "cashOnHand": 97391633.46
+      "totalReceipts": 1091590556.15,
+      "totalDisbursements": 1068098061.57,
+      "cashOnHand": 97391663
     },
     {
       "partyName": "Not reported by FEC",
@@ -159,9 +159,9 @@
       ],
       "committees": 18,
       "qualified": 2,
-      "totalReceipts": 317435.68,
-      "totalDisbursements": 305561.98,
-      "cashOnHand": 105649.82
+      "totalReceipts": 317485.68,
+      "totalDisbursements": 305604.62,
+      "cashOnHand": 105657.18
     },
     {
       "partyName": "Conservative Party",
@@ -10420,21 +10420,21 @@
       "connectedOrg": "CALIFORNIA REPUBLICAN PARTY",
       "fecUrl": "https://www.fec.gov/data/committee/C00409490/",
       "financials": {
-        "totalReceipts": 34392.88,
+        "totalReceipts": 34535.87,
         "transfersFromAffiliates": 0,
-        "individualContributions": 34360.44,
+        "individualContributions": 34503.43,
         "otherCommitteeContributions": 0,
-        "totalDisbursements": 36708.65,
+        "totalDisbursements": 36822.1,
         "transfersToAffiliates": 0,
         "cashBeginning": 12083.11,
-        "cashOnHand": 9767.34,
+        "cashOnHand": 9796.88,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 0,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-09-30"
+        "coverageEndDate": "2026-11-23"
       }
     },
     {
@@ -11230,6 +11230,42 @@
       }
     },
     {
+      "committeeId": "C00530808",
+      "name": "DEMOCRATIC CENTRAL COMMITTEE OF SHASTA COUNTY",
+      "treasurer": "CASIA, SARAH",
+      "city": "SAN JOSE",
+      "state": "CA",
+      "zip": "95103",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "X",
+      "committeeTypeFull": "Party — Nonqualified",
+      "partyCode": "DEM",
+      "partyName": "Democratic Party",
+      "bloc": "democratic",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": null,
+      "fecUrl": "https://www.fec.gov/data/committee/C00530808/",
+      "financials": {
+        "totalReceipts": 20230.99,
+        "transfersFromAffiliates": 0,
+        "individualContributions": 18480.99,
+        "otherCommitteeContributions": 1750,
+        "totalDisbursements": 17861.24,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 6112.35,
+        "cashOnHand": 6776.03,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 0,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 616.25,
+        "coverageEndDate": "2026-11-23"
+      }
+    },
+    {
       "committeeId": "C00315713",
       "name": "LIBERTARIAN PARTY OF ILLINOIS",
       "treasurer": "CLARK, RUSTY L",
@@ -11299,42 +11335,6 @@
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
         "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00530808",
-      "name": "DEMOCRATIC CENTRAL COMMITTEE OF SHASTA COUNTY",
-      "treasurer": "CASIA, SARAH",
-      "city": "SAN JOSE",
-      "state": "CA",
-      "zip": "95103",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "X",
-      "committeeTypeFull": "Party — Nonqualified",
-      "partyCode": "DEM",
-      "partyName": "Democratic Party",
-      "bloc": "democratic",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": null,
-      "fecUrl": "https://www.fec.gov/data/committee/C00530808/",
-      "financials": {
-        "totalReceipts": 19676,
-        "transfersFromAffiliates": 0,
-        "individualContributions": 17926,
-        "otherCommitteeContributions": 1750,
-        "totalDisbursements": 17157.85,
-        "transfersToAffiliates": 0,
-        "cashBeginning": 6112.35,
-        "cashOnHand": 6924.43,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 0,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 616.25,
-        "coverageEndDate": "2026-09-30"
       }
     },
     {
@@ -14146,6 +14146,42 @@
       }
     },
     {
+      "committeeId": "C00957696",
+      "name": "SHARON DEMOCRATIC TOWN COMMITTEE",
+      "treasurer": "FITZMAURICE, FRANK",
+      "city": "SHARON",
+      "state": "CT",
+      "zip": "06069",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "X",
+      "committeeTypeFull": "Party — Nonqualified",
+      "partyCode": "DEM",
+      "partyName": "Democratic Party",
+      "bloc": "democratic",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": "NONE",
+      "fecUrl": "https://www.fec.gov/data/committee/C00957696/",
+      "financials": {
+        "totalReceipts": 3475,
+        "transfersFromAffiliates": 0,
+        "individualContributions": 1525,
+        "otherCommitteeContributions": 1950,
+        "totalDisbursements": 22103.68,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 28123.94,
+        "cashOnHand": 9495.26,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 7000,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": "2026-11-23"
+      }
+    },
+    {
       "committeeId": "C00438028",
       "name": "MARIPOSA COUNTY DEMOCRATIC CENTRAL COMMITTEE",
       "treasurer": "MONSON, KIM",
@@ -14596,21 +14632,21 @@
       "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00891200/",
       "financials": {
-        "totalReceipts": 2266.54,
+        "totalReceipts": 2316.54,
         "transfersFromAffiliates": 1653.54,
-        "individualContributions": 613,
+        "individualContributions": 663,
         "otherCommitteeContributions": 0,
-        "totalDisbursements": 85.26,
+        "totalDisbursements": 127.9,
         "transfersToAffiliates": 0,
         "cashBeginning": 0,
-        "cashOnHand": 2112.58,
+        "cashOnHand": 2119.94,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 0,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-09-30"
+        "coverageEndDate": "2026-11-23"
       }
     },
     {
@@ -17763,6 +17799,42 @@
       "filingFrequency": "Quarterly filer",
       "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00800025/",
+      "financials": {
+        "totalReceipts": 0,
+        "transfersFromAffiliates": 0,
+        "individualContributions": 0,
+        "otherCommitteeContributions": 0,
+        "totalDisbursements": 0,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 0,
+        "cashOnHand": 0,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 0,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": null
+      }
+    },
+    {
+      "committeeId": "C00800202",
+      "name": "BLUE 50",
+      "treasurer": "BRISTER, TOBY",
+      "city": "PFLUGERVILLE",
+      "state": "TX",
+      "zip": "78660",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "X",
+      "committeeTypeFull": "Party — Nonqualified",
+      "partyCode": "DEM",
+      "partyName": "Democratic Party",
+      "bloc": "democratic",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": "NONE",
+      "fecUrl": "https://www.fec.gov/data/committee/C00800202/",
       "financials": {
         "totalReceipts": 0,
         "transfersFromAffiliates": 0,
@@ -21775,42 +21847,6 @@
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
         "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00957696",
-      "name": "SHARON DEMOCRATIC TOWN COMMITTEE",
-      "treasurer": "FITZMAURICE, FRANK",
-      "city": "SHARON",
-      "state": "CT",
-      "zip": "06069",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "X",
-      "committeeTypeFull": "Party — Nonqualified",
-      "partyCode": "DEM",
-      "partyName": "Democratic Party",
-      "bloc": "democratic",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": "NONE",
-      "fecUrl": "https://www.fec.gov/data/committee/C00957696/",
-      "financials": {
-        "totalReceipts": 0,
-        "transfersFromAffiliates": 0,
-        "individualContributions": 0,
-        "otherCommitteeContributions": 0,
-        "totalDisbursements": 0,
-        "transfersToAffiliates": 0,
-        "cashBeginning": 0,
-        "cashOnHand": 0,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 0,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 0,
-        "coverageEndDate": null
       }
     },
     {
