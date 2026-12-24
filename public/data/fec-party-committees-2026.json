@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-23T17:55:08.056Z",
+    "generatedAt": "2026-12-24T17:47:04.235Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Wed, 23 Dec 2026 06:43:32 GMT",
+        "lastModified": "Thu, 24 Dec 2026 06:41:41 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Wed, 23 Dec 2026 06:43:23 GMT",
+        "lastModified": "Thu, 24 Dec 2026 06:41:32 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -26,10 +26,10 @@
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2625130162.2,
-    "totalIndividualContributions": 1062338995.14,
-    "totalDisbursements": 2374543581.31,
-    "totalCashOnHand": 191698909.63,
+    "totalReceipts": 2625130167.2,
+    "totalIndividualContributions": 1062339000.14,
+    "totalDisbursements": 2374543641.45,
+    "totalCashOnHand": 191698854.49,
     "totalDebtsOwed": 100049136.08,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
@@ -38,9 +38,9 @@
         "committees": 236,
         "qualified": 105,
         "nonqualified": 131,
-        "totalReceipts": 1275494048.06,
-        "totalDisbursements": 1293702596.68,
-        "cashOnHand": 95053768.61,
+        "totalReceipts": 1275494053.06,
+        "totalDisbursements": 1293702656.82,
+        "cashOnHand": 95053713.47,
         "debtsOwed": 66673061.53
       },
       "republican": {
@@ -84,9 +84,9 @@
       ],
       "committees": 235,
       "qualified": 104,
-      "totalReceipts": 1275429792.39,
-      "totalDisbursements": 1293632596.68,
-      "cashOnHand": 95046710.32
+      "totalReceipts": 1275429797.39,
+      "totalDisbursements": 1293632656.82,
+      "cashOnHand": 95046655.18
     },
     {
       "partyName": "Republican Party",
@@ -4355,8 +4355,8 @@
     },
     {
       "committeeId": "C00402826",
-      "name": "SAN DIEGO COUNTY DEMOCRATIC PARTY (FED. ACCT.)",
-      "treasurer": "LEWIS, DENISE",
+      "name": "SAN DIEGO COUNTY DEMOCRATIC PARTY",
+      "treasurer": "RUSSELL, MARISSA",
       "city": "SAN DIEGO",
       "state": "CA",
       "zip": "92123",
@@ -4369,7 +4369,7 @@
       "bloc": "democratic",
       "filingFrequencyCode": "M",
       "filingFrequency": "Monthly filer",
-      "connectedOrg": "NONE",
+      "connectedOrg": null,
       "fecUrl": "https://www.fec.gov/data/committee/C00402826/",
       "financials": {
         "totalReceipts": 1217205.65,
@@ -4716,7 +4716,7 @@
     {
       "committeeId": "C00033134",
       "name": "COLORADO REPUBLICAN COMMITTEE",
-      "treasurer": "BJORKLUND, TOM",
+      "treasurer": "GAMBILL, KEATON",
       "city": "GREENWOOD VILLAGE",
       "state": "CO",
       "zip": "80112",
@@ -10564,21 +10564,21 @@
       "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00430108/",
       "financials": {
-        "totalReceipts": 32754.3,
+        "totalReceipts": 32759.3,
         "transfersFromAffiliates": 0,
-        "individualContributions": 18004.3,
+        "individualContributions": 18009.3,
         "otherCommitteeContributions": 14750,
-        "totalDisbursements": 25576.58,
+        "totalDisbursements": 25636.72,
         "transfersToAffiliates": 0,
         "cashBeginning": 16159.26,
-        "cashOnHand": 23700.67,
+        "cashOnHand": 23645.53,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 890,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-10-31"
+        "coverageEndDate": "2026-11-30"
       }
     },
     {
@@ -16705,9 +16705,9 @@
       "committeeId": "C00883710",
       "name": "USA REDEMPTION PARTY",
       "treasurer": "NICOLS, ASHAKI",
-      "city": "KINGSLAND",
+      "city": "MCDONOUGH",
       "state": "GA",
-      "zip": "31548",
+      "zip": "30253",
       "designationCode": "U",
       "designation": "Unauthorized",
       "committeeType": "X",
@@ -16717,7 +16717,7 @@
       "bloc": "uncoded_or_other",
       "filingFrequencyCode": "Q",
       "filingFrequency": "Quarterly filer",
-      "connectedOrg": null,
+      "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00883710/",
       "financials": {
         "totalReceipts": 0,
