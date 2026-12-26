@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-25T17:48:24.241Z",
+    "generatedAt": "2026-12-26T16:52:15.515Z",
     "jurisdictionCount": 56,
     "sources": [
       {
@@ -227,7 +227,7 @@
         "registrationLookup": "https://voterstatus.sos.ca.gov/"
       },
       "fec2026": {
-        "committeeCount": 134,
+        "committeeCount": 133,
         "qualifiedCount": 58,
         "nonMajorCount": 12,
         "totalReceipts": 38759061.76,
