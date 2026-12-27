@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-26T16:52:15.515Z",
+    "generatedAt": "2026-12-27T17:23:59.272Z",
     "jurisdictionCount": 56,
     "sources": [
       {
@@ -68,9 +68,9 @@
         "registrationLookup": "https://myvoterportal.alaska.gov/"
       },
       "fec2026": {
-        "committeeCount": 3,
+        "committeeCount": 4,
         "qualifiedCount": 2,
-        "nonMajorCount": 1,
+        "nonMajorCount": 2,
         "totalReceipts": 12925525.42,
         "totalCashOnHand": 1281386.56
       }
