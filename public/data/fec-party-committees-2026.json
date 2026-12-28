@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-27T17:23:59.272Z",
+    "generatedAt": "2026-12-28T21:31:51.627Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Sun, 27 Dec 2026 06:40:22 GMT",
+        "lastModified": "Mon, 28 Dec 2026 06:43:40 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Sun, 27 Dec 2026 06:40:13 GMT",
+        "lastModified": "Mon, 28 Dec 2026 06:43:31 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -12277,9 +12277,9 @@
       "committeeId": "C00318907",
       "name": "GREEN PARTY OF NEW YORK STATE",
       "treasurer": "PRZYBYLAK, CAROL S MS",
-      "city": "SLOAN",
+      "city": "ALBANY",
       "state": "NY",
-      "zip": "14212",
+      "zip": "12210",
       "designationCode": "U",
       "designation": "Unauthorized",
       "committeeType": "X",
@@ -12289,7 +12289,7 @@
       "bloc": "named_minor_or_independent",
       "filingFrequencyCode": "Q",
       "filingFrequency": "Quarterly filer",
-      "connectedOrg": null,
+      "connectedOrg": "NONE",
       "fecUrl": "https://www.fec.gov/data/committee/C00318907/",
       "financials": {
         "totalReceipts": 12067.4,
