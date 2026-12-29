@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-28T21:31:51.627Z",
+    "generatedAt": "2026-12-29T18:52:23.053Z",
     "jurisdictionCount": 56,
     "sources": [
       {
@@ -346,11 +346,11 @@
         "registrationLookup": "https://apps.dcboe.org/vrs"
       },
       "fec2026": {
-        "committeeCount": 21,
+        "committeeCount": 22,
         "qualifiedCount": 11,
         "nonMajorCount": 4,
-        "totalReceipts": 1741368033.39,
-        "totalCashOnHand": 139262022.29
+        "totalReceipts": 1741376770.79,
+        "totalCashOnHand": 139263870.53
       }
     },
     {
@@ -1765,11 +1765,11 @@
         "registrationLookup": "https://myvote.wi.gov/en-us/My-Voter-Info"
       },
       "fec2026": {
-        "committeeCount": 15,
+        "committeeCount": 14,
         "qualifiedCount": 6,
         "nonMajorCount": 0,
-        "totalReceipts": 38465392.31,
-        "totalCashOnHand": 2253464.84
+        "totalReceipts": 38456654.91,
+        "totalCashOnHand": 2251616.6
       }
     },
     {

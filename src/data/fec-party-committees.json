@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-28T21:31:51.627Z",
+    "generatedAt": "2026-12-29T18:52:23.053Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Mon, 28 Dec 2026 06:43:40 GMT",
+        "lastModified": "Tue, 29 Dec 2026 06:40:17 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Mon, 28 Dec 2026 06:43:31 GMT",
+        "lastModified": "Tue, 29 Dec 2026 06:40:08 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -12817,9 +12817,9 @@
       "committeeId": "C00956813",
       "name": "REPUBLICAN PARTY OF CUYAHOGA",
       "treasurer": "DATWYLER, THOMAS",
-      "city": "HUDSON",
-      "state": "WI",
-      "zip": "54016",
+      "city": "WASHINGTON",
+      "state": "DC",
+      "zip": "20006",
       "designationCode": "U",
       "designation": "Unauthorized",
       "committeeType": "X",
