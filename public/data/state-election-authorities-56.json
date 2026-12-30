@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-29T18:52:23.053Z",
+    "generatedAt": "2026-12-30T18:29:36.025Z",
     "jurisdictionCount": 56,
     "sources": [
       {
@@ -230,7 +230,7 @@
         "committeeCount": 133,
         "qualifiedCount": 58,
         "nonMajorCount": 12,
-        "totalReceipts": 38759061.76,
+        "totalReceipts": 38762400.08,
         "totalCashOnHand": 3695291.62
       }
     },

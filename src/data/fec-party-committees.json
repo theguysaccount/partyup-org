@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-29T18:52:23.053Z",
+    "generatedAt": "2026-12-30T18:29:36.025Z",
     "latestCoverageDate": "2026-12-10",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Tue, 29 Dec 2026 06:40:17 GMT",
+        "lastModified": "Wed, 30 Dec 2026 06:39:59 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Tue, 29 Dec 2026 06:40:08 GMT",
+        "lastModified": "Wed, 30 Dec 2026 06:39:50 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -26,11 +26,11 @@
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2625130167.2,
-    "totalIndividualContributions": 1062339000.14,
-    "totalDisbursements": 2374543641.45,
+    "totalReceipts": 2625133505.52,
+    "totalIndividualContributions": 1062342338.46,
+    "totalDisbursements": 2374547554.72,
     "totalCashOnHand": 191698854.49,
-    "totalDebtsOwed": 100049136.08,
+    "totalDebtsOwed": 100034124.46,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
       "democratic": {
@@ -48,10 +48,10 @@
         "committees": 233,
         "qualified": 114,
         "nonqualified": 119,
-        "totalReceipts": 1091590556.15,
-        "totalDisbursements": 1068098061.57,
+        "totalReceipts": 1091593894.47,
+        "totalDisbursements": 1068101974.84,
         "cashOnHand": 97391663,
-        "debtsOwed": 33141570.17
+        "debtsOwed": 33126558.55
       },
       "named_minor_or_independent": {
         "label": "Named Minor & Independent Parties",
@@ -97,8 +97,8 @@
       ],
       "committees": 233,
       "qualified": 114,
-      "totalReceipts": 1091590556.15,
-      "totalDisbursements": 1068098061.57,
+      "totalReceipts": 1091593894.47,
+      "totalDisbursements": 1068101974.84,
       "cashOnHand": 97391663
     },
     {
@@ -2760,12 +2760,12 @@
         "transfersToAffiliates": 271966.09,
         "cashBeginning": 586230.46,
         "cashOnHand": 646675.8,
-        "debtsOwed": 24750.64,
+        "debtsOwed": 9739.02,
         "nonfederalTransfersReceived": 341597.17,
         "contributionsToOtherCommittees": 6000,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 91441.43,
-        "nonfederalShareExpenditures": 840015.15,
+        "nonfederalShareExpenditures": 842780.15,
         "coverageEndDate": "2026-11-23"
       }
     },
@@ -7378,6 +7378,42 @@
       }
     },
     {
+      "committeeId": "C00556605",
+      "name": "NEVADA COUNTY REPUBLICAN PARTY",
+      "treasurer": "SILLER, TAMMIE",
+      "city": "GRASS VALLEY",
+      "state": "CA",
+      "zip": "95949",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "X",
+      "committeeTypeFull": "Party — Nonqualified",
+      "partyCode": "REP",
+      "partyName": "Republican Party",
+      "bloc": "republican",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": "NONE",
+      "fecUrl": "https://www.fec.gov/data/committee/C00556605/",
+      "financials": {
+        "totalReceipts": 146877.57,
+        "transfersFromAffiliates": 2598,
+        "individualContributions": 139279.57,
+        "otherCommitteeContributions": 5000,
+        "totalDisbursements": 149756.23,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 25121.08,
+        "cashOnHand": 21814.22,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 0,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 6735.82,
+        "coverageEndDate": "2026-11-23"
+      }
+    },
+    {
       "committeeId": "C00403907",
       "name": "LIBERTARIAN PARTY OF MICHIGAN EXECUTIVE COMMITTEE, INC.",
       "treasurer": "DUKE, ANDREW",
@@ -7446,42 +7482,6 @@
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00556605",
-      "name": "NEVADA COUNTY REPUBLICAN PARTY",
-      "treasurer": "SILLER, TAMMIE",
-      "city": "GRASS VALLEY",
-      "state": "CA",
-      "zip": "95949",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "X",
-      "committeeTypeFull": "Party — Nonqualified",
-      "partyCode": "REP",
-      "partyName": "Republican Party",
-      "bloc": "republican",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": "NONE",
-      "fecUrl": "https://www.fec.gov/data/committee/C00556605/",
-      "financials": {
-        "totalReceipts": 143539.25,
-        "transfersFromAffiliates": 2598,
-        "individualContributions": 135941.25,
-        "otherCommitteeContributions": 5000,
-        "totalDisbursements": 145842.96,
-        "transfersToAffiliates": 0,
-        "cashBeginning": 25121.08,
-        "cashOnHand": 21814.22,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 0,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 6735.82,
         "coverageEndDate": "2026-11-23"
       }
     },
