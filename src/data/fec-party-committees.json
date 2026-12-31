@@ -1,35 +1,35 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-30T18:29:36.025Z",
-    "latestCoverageDate": "2026-12-10",
+    "generatedAt": "2026-12-31T18:49:32.998Z",
+    "latestCoverageDate": "2026-12-31",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Wed, 30 Dec 2026 06:39:59 GMT",
+        "lastModified": "Thu, 31 Dec 2026 06:40:50 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Wed, 30 Dec 2026 06:39:50 GMT",
+        "lastModified": "Thu, 31 Dec 2026 06:40:42 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
     "scopeNote": "Includes every political party committee (FEC types X, Y, Z) present in the 2025-2026 FEC Committee Master joined with official 2025-2026 cycle financial summaries. Street mailing lines are intentionally excluded."
   },
   "summary": {
-    "totalCommittees": 631,
+    "totalCommittees": 632,
     "qualifiedCommittees": 234,
-    "nonqualifiedCommittees": 397,
+    "nonqualifiedCommittees": 398,
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2625133505.52,
+    "totalReceipts": 2625138005.52,
     "totalIndividualContributions": 1062342338.46,
-    "totalDisbursements": 2374547554.72,
-    "totalCashOnHand": 191698854.49,
+    "totalDisbursements": 2374555140.84,
+    "totalCashOnHand": 191695768.37,
     "totalDebtsOwed": 100034124.46,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
@@ -48,16 +48,16 @@
         "committees": 233,
         "qualified": 114,
         "nonqualified": 119,
-        "totalReceipts": 1091593894.47,
-        "totalDisbursements": 1068101974.84,
-        "cashOnHand": 97391663,
+        "totalReceipts": 1091598394.47,
+        "totalDisbursements": 1068109560.96,
+        "cashOnHand": 97388576.88,
         "debtsOwed": 33126558.55
       },
       "named_minor_or_independent": {
         "label": "Named Minor & Independent Parties",
-        "committees": 111,
+        "committees": 112,
         "qualified": 10,
-        "nonqualified": 101,
+        "nonqualified": 102,
         "totalReceipts": 9921664.96,
         "totalDisbursements": 12331001.68,
         "cashOnHand": -966743.09,
@@ -97,9 +97,9 @@
       ],
       "committees": 233,
       "qualified": 114,
-      "totalReceipts": 1091593894.47,
-      "totalDisbursements": 1068101974.84,
-      "cashOnHand": 97391663
+      "totalReceipts": 1091598394.47,
+      "totalDisbursements": 1068109560.96,
+      "cashOnHand": 97388576.88
     },
     {
       "partyName": "Not reported by FEC",
@@ -132,7 +132,7 @@
         "WFP",
         "WOR"
       ],
-      "committees": 16,
+      "committees": 17,
       "qualified": 1,
       "totalReceipts": 1586068.32,
       "totalDisbursements": 1673682,
@@ -7738,6 +7738,42 @@
       }
     },
     {
+      "committeeId": "C00528935",
+      "name": "REPUBLICAN EXECUTIVE COMMITTEE OF VOLUSIA COUNTY",
+      "treasurer": "REID, JOHN MR.",
+      "city": "DAYTONA BEACH",
+      "state": "FL",
+      "zip": "32120",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "Y",
+      "committeeTypeFull": "Party — Qualified",
+      "partyCode": "REP",
+      "partyName": "Republican Party",
+      "bloc": "republican",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": "REPUBLICAN PARTY OF FLORIDA",
+      "fecUrl": "https://www.fec.gov/data/committee/C00528935/",
+      "financials": {
+        "totalReceipts": 121694.32,
+        "transfersFromAffiliates": 0,
+        "individualContributions": 42799.92,
+        "otherCommitteeContributions": 6500,
+        "totalDisbursements": 130237.77,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 10625.3,
+        "cashOnHand": 2098.84,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 50173.32,
+        "contributionsToOtherCommittees": 0,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 100549.02,
+        "coverageEndDate": "2026-12-31"
+      }
+    },
+    {
       "committeeId": "C00403535",
       "name": "SAN MATEO COUNTY REPUBLICAN PARTY (FED. ACCT.)",
       "treasurer": "RUPERT, KIM A",
@@ -7806,42 +7842,6 @@
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 40023.59,
-        "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00528935",
-      "name": "REPUBLICAN EXECUTIVE COMMITTEE OF VOLUSIA COUNTY",
-      "treasurer": "REID, JOHN MR.",
-      "city": "DAYTONA BEACH",
-      "state": "FL",
-      "zip": "32120",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "Y",
-      "committeeTypeFull": "Party — Qualified",
-      "partyCode": "REP",
-      "partyName": "Republican Party",
-      "bloc": "republican",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": "REPUBLICAN PARTY OF FLORIDA",
-      "fecUrl": "https://www.fec.gov/data/committee/C00528935/",
-      "financials": {
-        "totalReceipts": 117194.32,
-        "transfersFromAffiliates": 0,
-        "individualContributions": 42799.92,
-        "otherCommitteeContributions": 3500,
-        "totalDisbursements": 122651.65,
-        "transfersToAffiliates": 0,
-        "cashBeginning": 10625.3,
-        "cashOnHand": 5184.96,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 48673.32,
-        "contributionsToOtherCommittees": 0,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 94555.99,
         "coverageEndDate": "2026-11-23"
       }
     },
@@ -11952,10 +11952,10 @@
     {
       "committeeId": "C00758375",
       "name": "BRAZORIA COUNTY REPUBLICAN PARTY",
-      "treasurer": "GIESECKE, ROB",
-      "city": "DAMON",
+      "treasurer": "STROSCHEIN, THOMAS",
+      "city": "LAKE JACKSON",
       "state": "TX",
-      "zip": "77430",
+      "zip": "77566",
       "designationCode": "U",
       "designation": "Unauthorized",
       "committeeType": "X",
@@ -11965,7 +11965,7 @@
       "bloc": "republican",
       "filingFrequencyCode": "M",
       "filingFrequency": "Monthly filer",
-      "connectedOrg": null,
+      "connectedOrg": "REPUBLICAN PARTY OF TEXAS",
       "fecUrl": "https://www.fec.gov/data/committee/C00758375/",
       "financials": {
         "totalReceipts": 13750,
@@ -20158,6 +20158,42 @@
       }
     },
     {
+      "committeeId": "C00800229",
+      "name": "LEMON PARTY US",
+      "treasurer": "BARRELLA, ALEXANDER WILLIAM",
+      "city": "CHAPEL HILL",
+      "state": "NC",
+      "zip": "27516",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "X",
+      "committeeTypeFull": "Party — Nonqualified",
+      "partyCode": "W",
+      "partyName": "Working Families Party",
+      "bloc": "named_minor_or_independent",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": "NONE",
+      "fecUrl": "https://www.fec.gov/data/committee/C00800229/",
+      "financials": {
+        "totalReceipts": 0,
+        "transfersFromAffiliates": 0,
+        "individualContributions": 0,
+        "otherCommitteeContributions": 0,
+        "totalDisbursements": 0,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 0,
+        "cashOnHand": 0,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 0,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": null
+      }
+    },
+    {
       "committeeId": "C00882860",
       "name": "LGBTQIA COUNCIL FOR KENTUCKY DEMOCRATS",
       "treasurer": "THORNTON, NISIA",
@@ -21846,7 +21882,7 @@
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
+        "coverageEndDate": "2026-12-31"
       }
     },
     {
