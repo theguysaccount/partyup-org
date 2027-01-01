@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2026-12-31T18:49:32.998Z",
+    "generatedAt": "2027-01-01T18:53:11.437Z",
     "latestCoverageDate": "2026-12-31",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Thu, 31 Dec 2026 06:40:50 GMT",
+        "lastModified": "Fri, 01 Jan 2027 06:39:59 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Thu, 31 Dec 2026 06:40:42 GMT",
+        "lastModified": "Fri, 01 Jan 2027 06:39:52 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -26,10 +26,10 @@
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2625138005.52,
-    "totalIndividualContributions": 1062342338.46,
-    "totalDisbursements": 2374555140.84,
-    "totalCashOnHand": 191695768.37,
+    "totalReceipts": 2625138150.52,
+    "totalIndividualContributions": 1062342483.46,
+    "totalDisbursements": 2372141383.77,
+    "totalCashOnHand": 194114580.04,
     "totalDebtsOwed": 100034124.46,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
@@ -38,9 +38,9 @@
         "committees": 236,
         "qualified": 105,
         "nonqualified": 131,
-        "totalReceipts": 1275494053.06,
-        "totalDisbursements": 1293702656.82,
-        "cashOnHand": 95053713.47,
+        "totalReceipts": 1275494198.06,
+        "totalDisbursements": 1293703270.7,
+        "cashOnHand": 95058154.19,
         "debtsOwed": 66673061.53
       },
       "republican": {
@@ -59,8 +59,8 @@
         "qualified": 10,
         "nonqualified": 102,
         "totalReceipts": 9921664.96,
-        "totalDisbursements": 12331001.68,
-        "cashOnHand": -966743.09,
+        "totalDisbursements": 9916630.73,
+        "cashOnHand": 1447627.86,
         "debtsOwed": 229004.38
       },
       "uncoded_or_other": {
@@ -84,9 +84,9 @@
       ],
       "committees": 235,
       "qualified": 104,
-      "totalReceipts": 1275429797.39,
-      "totalDisbursements": 1293632656.82,
-      "cashOnHand": 95046655.18
+      "totalReceipts": 1275429942.39,
+      "totalDisbursements": 1293633270.7,
+      "cashOnHand": 95051095.9
     },
     {
       "partyName": "Republican Party",
@@ -120,8 +120,8 @@
       "committees": 32,
       "qualified": 3,
       "totalReceipts": 7537927.82,
-      "totalDisbursements": 9811368.67,
-      "cashOnHand": -1679345.78
+      "totalDisbursements": 7396997.72,
+      "cashOnHand": 735025.17
     },
     {
       "partyName": "Working Families Party",
@@ -1856,10 +1856,10 @@
         "transfersFromAffiliates": 3145106.57,
         "individualContributions": 1652877.62,
         "otherCommitteeContributions": 147019.07,
-        "totalDisbursements": 7976039.67,
+        "totalDisbursements": 5561668.72,
         "transfersToAffiliates": 89767.62,
         "cashBeginning": 464456.47,
-        "cashOnHand": -1950734.88,
+        "cashOnHand": 463636.07,
         "debtsOwed": 683.12,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 0,
@@ -13498,6 +13498,42 @@
       }
     },
     {
+      "committeeId": "C00024455",
+      "name": "MICHIGAN FIRST CONGRESSIONAL DISTRICT DEMOCRATS",
+      "treasurer": "JOHN P BRAAMSE",
+      "city": "MARQUETTE",
+      "state": "MI",
+      "zip": "49855",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "X",
+      "committeeTypeFull": "Party — Nonqualified",
+      "partyCode": "DEM",
+      "partyName": "Democratic Party",
+      "bloc": "democratic",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": null,
+      "fecUrl": "https://www.fec.gov/data/committee/C00024455/",
+      "financials": {
+        "totalReceipts": 5390.42,
+        "transfersFromAffiliates": 2369.42,
+        "individualContributions": 3021,
+        "otherCommitteeContributions": 0,
+        "totalDisbursements": 6452.93,
+        "transfersToAffiliates": 107.95,
+        "cashBeginning": 0,
+        "cashOnHand": 1022.49,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 5600,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": "2026-11-23"
+      }
+    },
+    {
       "committeeId": "C00956441",
       "name": "INGHAM COUNTY DEMOCRATIC PARTY FED PAC",
       "treasurer": "O'ROURKE, CAITLIN",
@@ -13563,42 +13599,6 @@
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 5000,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00024455",
-      "name": "MICHIGAN FIRST CONGRESSIONAL DISTRICT DEMOCRATS",
-      "treasurer": "JOHN P BRAAMSE",
-      "city": "MARQUETTE",
-      "state": "MI",
-      "zip": "49855",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "X",
-      "committeeTypeFull": "Party — Nonqualified",
-      "partyCode": "DEM",
-      "partyName": "Democratic Party",
-      "bloc": "democratic",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": null,
-      "fecUrl": "https://www.fec.gov/data/committee/C00024455/",
-      "financials": {
-        "totalReceipts": 5245.42,
-        "transfersFromAffiliates": 2369.42,
-        "individualContributions": 2876,
-        "otherCommitteeContributions": 0,
-        "totalDisbursements": 5839.05,
-        "transfersToAffiliates": 107.95,
-        "cashBeginning": 0,
-        "cashOnHand": -3418.23,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 5600,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
@@ -16596,10 +16596,10 @@
     {
       "committeeId": "C00454751",
       "name": "5TH CONGRESSIONAL DISTRICT OF VIRGINIA REPUBLICAN COMMITTEE",
-      "treasurer": "CHRISTIAN (INTERIM TREASURER), RAMONA MS.",
-      "city": "ARVONIA",
+      "treasurer": "GLASS, SANDY H",
+      "city": "LYNCHBURG",
       "state": "VA",
-      "zip": "23004",
+      "zip": "24502",
       "designationCode": "U",
       "designation": "Unauthorized",
       "committeeType": "X",
