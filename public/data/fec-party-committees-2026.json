@@ -1,19 +1,19 @@
 {
   "metadata": {
     "cycle": 2026,
-    "generatedAt": "2027-01-01T18:53:11.437Z",
+    "generatedAt": "2027-01-02T17:26:24.304Z",
     "latestCoverageDate": "2026-12-31",
     "sources": [
       {
         "name": "FEC 2026 Committee Master Bulk File (cm26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/cm26.zip",
-        "lastModified": "Fri, 01 Jan 2027 06:39:59 GMT",
+        "lastModified": "Sat, 02 Jan 2027 06:46:22 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/committee-master-file-description/"
       },
       {
         "name": "FEC 2026 PAC & Party Summary Bulk File (webk26.zip)",
         "url": "https://www.fec.gov/files/bulk-downloads/2026/webk26.zip",
-        "lastModified": "Fri, 01 Jan 2027 06:39:52 GMT",
+        "lastModified": "Sat, 02 Jan 2027 06:46:14 GMT",
         "descriptionUrl": "https://www.fec.gov/campaign-finance-data/pac-and-party-summary-file-description/"
       }
     ],
@@ -26,10 +26,10 @@
     "nonfederalCommittees": 0,
     "jurisdictionsRepresented": 56,
     "distinctPartyLabels": 38,
-    "totalReceipts": 2625138150.52,
-    "totalIndividualContributions": 1062342483.46,
-    "totalDisbursements": 2372141383.77,
-    "totalCashOnHand": 194114580.04,
+    "totalReceipts": 2625143425.14,
+    "totalIndividualContributions": 1062346231.38,
+    "totalDisbursements": 2372145353.91,
+    "totalCashOnHand": 194113994.51,
     "totalDebtsOwed": 100034124.46,
     "totalPartyCoordinatedExpenditures": 518692569.5,
     "byBloc": {
@@ -38,9 +38,9 @@
         "committees": 236,
         "qualified": 105,
         "nonqualified": 131,
-        "totalReceipts": 1275494198.06,
-        "totalDisbursements": 1293703270.7,
-        "cashOnHand": 95058154.19,
+        "totalReceipts": 1275497946,
+        "totalDisbursements": 1293704825.34,
+        "cashOnHand": 95058457.48,
         "debtsOwed": 66673061.53
       },
       "republican": {
@@ -48,9 +48,9 @@
         "committees": 233,
         "qualified": 114,
         "nonqualified": 119,
-        "totalReceipts": 1091598394.47,
-        "totalDisbursements": 1068109560.96,
-        "cashOnHand": 97388576.88,
+        "totalReceipts": 1091599753.77,
+        "totalDisbursements": 1068111976.46,
+        "cashOnHand": 97387520.68,
         "debtsOwed": 33126558.55
       },
       "named_minor_or_independent": {
@@ -58,9 +58,9 @@
         "committees": 112,
         "qualified": 10,
         "nonqualified": 102,
-        "totalReceipts": 9921664.96,
+        "totalReceipts": 9921832.34,
         "totalDisbursements": 9916630.73,
-        "cashOnHand": 1447627.86,
+        "cashOnHand": 1447795.24,
         "debtsOwed": 229004.38
       },
       "uncoded_or_other": {
@@ -84,9 +84,9 @@
       ],
       "committees": 235,
       "qualified": 104,
-      "totalReceipts": 1275429942.39,
-      "totalDisbursements": 1293633270.7,
-      "cashOnHand": 95051095.9
+      "totalReceipts": 1275433690.33,
+      "totalDisbursements": 1293634825.34,
+      "cashOnHand": 95051399.19
     },
     {
       "partyName": "Republican Party",
@@ -97,9 +97,9 @@
       ],
       "committees": 233,
       "qualified": 114,
-      "totalReceipts": 1091598394.47,
-      "totalDisbursements": 1068109560.96,
-      "cashOnHand": 97388576.88
+      "totalReceipts": 1091599753.77,
+      "totalDisbursements": 1068111976.46,
+      "cashOnHand": 97387520.68
     },
     {
       "partyName": "Not reported by FEC",
@@ -119,9 +119,9 @@
       ],
       "committees": 32,
       "qualified": 3,
-      "totalReceipts": 7537927.82,
+      "totalReceipts": 7538095.2,
       "totalDisbursements": 7396997.72,
-      "cashOnHand": 735025.17
+      "cashOnHand": 735192.55
     },
     {
       "partyName": "Working Families Party",
@@ -7468,21 +7468,21 @@
       "connectedOrg": "KENNEDY VICTORY FUND 2024",
       "fecUrl": "https://www.fec.gov/data/committee/C00889006/",
       "financials": {
-        "totalReceipts": 144014.22,
+        "totalReceipts": 144181.6,
         "transfersFromAffiliates": 144014.22,
         "individualContributions": 0,
         "otherCommitteeContributions": 0,
         "totalDisbursements": 141762.8,
         "transfersToAffiliates": 119223.3,
         "cashBeginning": 9171,
-        "cashOnHand": 11422.42,
+        "cashOnHand": 11589.8,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 0,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
+        "coverageEndDate": "2026-12-31"
       }
     },
     {
@@ -8368,21 +8368,21 @@
       "connectedOrg": "REPUBLICAN PARTY OF TEXAS",
       "fecUrl": "https://www.fec.gov/data/committee/C00760603/",
       "financials": {
-        "totalReceipts": 95401.32,
+        "totalReceipts": 96760.62,
         "transfersFromAffiliates": 2338.41,
         "individualContributions": 52228.64,
-        "otherCommitteeContributions": 2274.78,
-        "totalDisbursements": 105052.88,
+        "otherCommitteeContributions": 3634.08,
+        "totalDisbursements": 107468.38,
         "transfersToAffiliates": 4516,
         "cashBeginning": 24218.81,
-        "cashOnHand": 14567.25,
+        "cashOnHand": 13511.05,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 24721.79,
         "contributionsToOtherCommittees": 0,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 89994.08,
-        "coverageEndDate": "2026-11-23"
+        "nonfederalShareExpenditures": 92187.77,
+        "coverageEndDate": "2026-12-31"
       }
     },
     {
@@ -12022,6 +12022,42 @@
       }
     },
     {
+      "committeeId": "C00425520",
+      "name": "IOWA THIRD CONGRESSIONAL DISTRICT DEMOCRATIC CENTRAL COMMITTEE",
+      "treasurer": "NARUP, ROBERT R",
+      "city": "VILLISCA",
+      "state": "IA",
+      "zip": "50864",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "Y",
+      "committeeTypeFull": "Party — Qualified",
+      "partyCode": "DEM",
+      "partyName": "Democratic Party",
+      "bloc": "democratic",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": "NONE",
+      "fecUrl": "https://www.fec.gov/data/committee/C00425520/",
+      "financials": {
+        "totalReceipts": 13549.82,
+        "transfersFromAffiliates": 0,
+        "individualContributions": 13549.82,
+        "otherCommitteeContributions": 0,
+        "totalDisbursements": 14590.83,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 6795.91,
+        "cashOnHand": 5754.9,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 10000,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": "2026-12-31"
+      }
+    },
+    {
       "committeeId": "C00766964",
       "name": "LEON COUNTY DEMOCRATIC EXECUTIVE COMMITTEE",
       "treasurer": "CROWLEY, WILL",
@@ -12087,42 +12123,6 @@
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 0,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00425520",
-      "name": "IOWA THIRD CONGRESSIONAL DISTRICT DEMOCRATIC CENTRAL COMMITTEE",
-      "treasurer": "NARUP, ROBERT R",
-      "city": "VILLISCA",
-      "state": "IA",
-      "zip": "50864",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "Y",
-      "committeeTypeFull": "Party — Qualified",
-      "partyCode": "DEM",
-      "partyName": "Democratic Party",
-      "bloc": "democratic",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": "NONE",
-      "fecUrl": "https://www.fec.gov/data/committee/C00425520/",
-      "financials": {
-        "totalReceipts": 12502.9,
-        "transfersFromAffiliates": 0,
-        "individualContributions": 12502.9,
-        "otherCommitteeContributions": 0,
-        "totalDisbursements": 14562.47,
-        "transfersToAffiliates": 0,
-        "cashBeginning": 6795.91,
-        "cashOnHand": 4736.34,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 10000,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
@@ -12310,6 +12310,42 @@
       }
     },
     {
+      "committeeId": "C00542720",
+      "name": "6TH CONGRESSIONAL DISTRICT DEMOCRATS",
+      "treasurer": "SCOTT, DOUG MR.",
+      "city": "DEARBORN",
+      "state": "MI",
+      "zip": "48124",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "Y",
+      "committeeTypeFull": "Party — Qualified",
+      "partyCode": "DEM",
+      "partyName": "Democratic Party",
+      "bloc": "democratic",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": null,
+      "fecUrl": "https://www.fec.gov/data/committee/C00542720/",
+      "financials": {
+        "totalReceipts": 11946,
+        "transfersFromAffiliates": 0,
+        "individualContributions": 11946,
+        "otherCommitteeContributions": 0,
+        "totalDisbursements": 5640.27,
+        "transfersToAffiliates": 0,
+        "cashBeginning": 4680.6,
+        "cashOnHand": 10986.33,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 0,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": "2026-12-31"
+      }
+    },
+    {
       "committeeId": "C00882175",
       "name": "NCGOP FIRST CONGRESSIONAL DISTRICT",
       "treasurer": "WASSERBERG, VIRGINIA",
@@ -12415,42 +12451,6 @@
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
         "coverageEndDate": "2026-11-30"
-      }
-    },
-    {
-      "committeeId": "C00542720",
-      "name": "6TH CONGRESSIONAL DISTRICT DEMOCRATS",
-      "treasurer": "SCOTT, DOUG MR.",
-      "city": "DEARBORN",
-      "state": "MI",
-      "zip": "48124",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "Y",
-      "committeeTypeFull": "Party — Qualified",
-      "partyCode": "DEM",
-      "partyName": "Democratic Party",
-      "bloc": "democratic",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": null,
-      "fecUrl": "https://www.fec.gov/data/committee/C00542720/",
-      "financials": {
-        "totalReceipts": 11135,
-        "transfersFromAffiliates": 0,
-        "individualContributions": 11135,
-        "otherCommitteeContributions": 0,
-        "totalDisbursements": 4113.99,
-        "transfersToAffiliates": 0,
-        "cashBeginning": 4680.6,
-        "cashOnHand": 11701.61,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 0,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
       }
     },
     {
@@ -13030,6 +13030,42 @@
       }
     },
     {
+      "committeeId": "C00024455",
+      "name": "MICHIGAN FIRST CONGRESSIONAL DISTRICT DEMOCRATS",
+      "treasurer": "JOHN P BRAAMSE",
+      "city": "MARQUETTE",
+      "state": "MI",
+      "zip": "49855",
+      "designationCode": "U",
+      "designation": "Unauthorized",
+      "committeeType": "X",
+      "committeeTypeFull": "Party — Nonqualified",
+      "partyCode": "DEM",
+      "partyName": "Democratic Party",
+      "bloc": "democratic",
+      "filingFrequencyCode": "Q",
+      "filingFrequency": "Quarterly filer",
+      "connectedOrg": null,
+      "fecUrl": "https://www.fec.gov/data/committee/C00024455/",
+      "financials": {
+        "totalReceipts": 7280.42,
+        "transfersFromAffiliates": 2369.42,
+        "individualContributions": 4911,
+        "otherCommitteeContributions": 0,
+        "totalDisbursements": 6452.93,
+        "transfersToAffiliates": 107.95,
+        "cashBeginning": 0,
+        "cashOnHand": 1022.49,
+        "debtsOwed": 0,
+        "nonfederalTransfersReceived": 0,
+        "contributionsToOtherCommittees": 5600,
+        "independentExpenditures": 0,
+        "partyCoordinatedExpenditures": 0,
+        "nonfederalShareExpenditures": 0,
+        "coverageEndDate": "2026-11-23"
+      }
+    },
+    {
       "committeeId": "C00842559",
       "name": "EL PASO COUNTY DEMOCRATIC PARTY - FEDERAL",
       "treasurer": "BROWN, LYNNE",
@@ -13264,21 +13300,21 @@
       "connectedOrg": "IOWA DEMOCRATIC PARTY",
       "fecUrl": "https://www.fec.gov/data/committee/C00374306/",
       "financials": {
-        "totalReceipts": 6342.26,
+        "totalReceipts": 6342.28,
         "transfersFromAffiliates": 0,
         "individualContributions": 4817,
         "otherCommitteeContributions": 1525,
         "totalDisbursements": 5838.63,
         "transfersToAffiliates": 0,
         "cashBeginning": 2926.38,
-        "cashOnHand": 3430.01,
+        "cashOnHand": 3430.03,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 5000,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
+        "coverageEndDate": "2026-12-31"
       }
     },
     {
@@ -13491,42 +13527,6 @@
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 2500,
-        "independentExpenditures": 0,
-        "partyCoordinatedExpenditures": 0,
-        "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
-      }
-    },
-    {
-      "committeeId": "C00024455",
-      "name": "MICHIGAN FIRST CONGRESSIONAL DISTRICT DEMOCRATS",
-      "treasurer": "JOHN P BRAAMSE",
-      "city": "MARQUETTE",
-      "state": "MI",
-      "zip": "49855",
-      "designationCode": "U",
-      "designation": "Unauthorized",
-      "committeeType": "X",
-      "committeeTypeFull": "Party — Nonqualified",
-      "partyCode": "DEM",
-      "partyName": "Democratic Party",
-      "bloc": "democratic",
-      "filingFrequencyCode": "Q",
-      "filingFrequency": "Quarterly filer",
-      "connectedOrg": null,
-      "fecUrl": "https://www.fec.gov/data/committee/C00024455/",
-      "financials": {
-        "totalReceipts": 5390.42,
-        "transfersFromAffiliates": 2369.42,
-        "individualContributions": 3021,
-        "otherCommitteeContributions": 0,
-        "totalDisbursements": 6452.93,
-        "transfersToAffiliates": 107.95,
-        "cashBeginning": 0,
-        "cashOnHand": 1022.49,
-        "debtsOwed": 0,
-        "nonfederalTransfersReceived": 0,
-        "contributionsToOtherCommittees": 5600,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
@@ -15611,14 +15611,14 @@
         "totalDisbursements": 1293.98,
         "transfersToAffiliates": 0,
         "cashBeginning": 1734.44,
-        "cashOnHand": 540.46,
+        "cashOnHand": 540.45,
         "debtsOwed": 0,
         "nonfederalTransfersReceived": 0,
         "contributionsToOtherCommittees": 1193.98,
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
+        "coverageEndDate": "2026-12-31"
       }
     },
     {
@@ -22314,7 +22314,7 @@
         "independentExpenditures": 0,
         "partyCoordinatedExpenditures": 0,
         "nonfederalShareExpenditures": 0,
-        "coverageEndDate": "2026-11-23"
+        "coverageEndDate": "2026-12-31"
       }
     },
     {

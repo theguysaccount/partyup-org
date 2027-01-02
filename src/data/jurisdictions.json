@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generatedAt": "2027-01-01T18:53:11.437Z",
+    "generatedAt": "2027-01-02T17:26:24.304Z",
     "jurisdictionCount": 56,
     "sources": [
       {
@@ -608,8 +608,8 @@
         "committeeCount": 9,
         "qualifiedCount": 4,
         "nonMajorCount": 0,
-        "totalReceipts": 19635217.77,
-        "totalCashOnHand": 1651505.28
+        "totalReceipts": 19636264.71,
+        "totalCashOnHand": 1652523.86
       }
     },
     {
@@ -832,8 +832,8 @@
         "committeeCount": 27,
         "qualifiedCount": 13,
         "nonMajorCount": 3,
-        "totalReceipts": 31097178.62,
-        "totalCashOnHand": 2199959.1
+        "totalReceipts": 31099879.62,
+        "totalCashOnHand": 2199243.82
       }
     },
     {
@@ -949,8 +949,8 @@
         "committeeCount": 3,
         "qualifiedCount": 2,
         "nonMajorCount": 1,
-        "totalReceipts": 5389808.83,
-        "totalCashOnHand": 858880.99
+        "totalReceipts": 5389976.21,
+        "totalCashOnHand": 859048.37
       }
     },
     {
@@ -1556,8 +1556,8 @@
         "committeeCount": 41,
         "qualifiedCount": 9,
         "nonMajorCount": 3,
-        "totalReceipts": 42493536.36,
-        "totalCashOnHand": 2226549.48
+        "totalReceipts": 42494895.66,
+        "totalCashOnHand": 2225493.28
       }
     },
     {
@@ -1769,7 +1769,7 @@
         "qualifiedCount": 6,
         "nonMajorCount": 0,
         "totalReceipts": 38456654.91,
-        "totalCashOnHand": 2251616.6
+        "totalCashOnHand": 2251616.59
       }
     },
     {
